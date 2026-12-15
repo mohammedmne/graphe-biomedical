@@ -1,0 +1,6 @@
+{
+  "medicament_id": "MED001",
+  "nom": "Médicament A",
+  "traite": ["MAL001", "MAL002"],
+  "source": { "titre": "Source fictive 3", "annee": 2024 }
+}
