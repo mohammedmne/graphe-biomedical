@@ -1,0 +1,1502 @@
+[
+  {
+    "symptome_id": "SYM001",
+    "nom": "Symptome 1",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC004",
+      "titre": "Source fictive 4",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM002",
+    "nom": "Symptome 2",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM003",
+    "nom": "Symptome 3",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM004",
+    "nom": "Symptome 4",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2024
+    }
+  },
+  {
+    "symptome_id": "SYM005",
+    "nom": "Symptome 5",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC005",
+      "titre": "Source fictive 5",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM006",
+    "nom": "Symptome 6",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM007",
+    "nom": "Symptome 7",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC078",
+      "titre": "Source fictive 78",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM008",
+    "nom": "Symptome 8",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC026",
+      "titre": "Source fictive 26",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM009",
+    "nom": "Symptome 9",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM010",
+    "nom": "Symptome 10",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2019
+    }
+  },
+  {
+    "symptome_id": "SYM011",
+    "nom": "Symptome 11",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM012",
+    "nom": "Symptome 12",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2019
+    }
+  },
+  {
+    "symptome_id": "SYM013",
+    "nom": "Symptome 13",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2020
+    }
+  },
+  {
+    "symptome_id": "SYM014",
+    "nom": "Symptome 14",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2021
+    }
+  },
+  {
+    "symptome_id": "SYM015",
+    "nom": "Symptome 15",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC046",
+      "titre": "Source fictive 46",
+      "annee": 2020
+    }
+  },
+  {
+    "symptome_id": "SYM016",
+    "nom": "Symptome 16",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM017",
+    "nom": "Symptome 17",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM018",
+    "nom": "Symptome 18",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2023
+    }
+  },
+  {
+    "symptome_id": "SYM019",
+    "nom": "Symptome 19",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2020
+    }
+  },
+  {
+    "symptome_id": "SYM020",
+    "nom": "Symptome 20",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC025",
+      "titre": "Source fictive 25",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM021",
+    "nom": "Symptome 21",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC006",
+      "titre": "Source fictive 6",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM022",
+    "nom": "Symptome 22",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM023",
+    "nom": "Symptome 23",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2021
+    }
+  },
+  {
+    "symptome_id": "SYM024",
+    "nom": "Symptome 24",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC059",
+      "titre": "Source fictive 59",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM025",
+    "nom": "Symptome 25",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2020
+    }
+  },
+  {
+    "symptome_id": "SYM026",
+    "nom": "Symptome 26",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC027",
+      "titre": "Source fictive 27",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM027",
+    "nom": "Symptome 27",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2024
+    }
+  },
+  {
+    "symptome_id": "SYM028",
+    "nom": "Symptome 28",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM029",
+    "nom": "Symptome 29",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2022
+    }
+  },
+  {
+    "symptome_id": "SYM030",
+    "nom": "Symptome 30",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC035",
+      "titre": "Source fictive 35",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM031",
+    "nom": "Symptome 31",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM032",
+    "nom": "Symptome 32",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC008",
+      "titre": "Source fictive 8",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM033",
+    "nom": "Symptome 33",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2021
+    }
+  },
+  {
+    "symptome_id": "SYM034",
+    "nom": "Symptome 34",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM035",
+    "nom": "Symptome 35",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM036",
+    "nom": "Symptome 36",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC051",
+      "titre": "Source fictive 51",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM037",
+    "nom": "Symptome 37",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC019",
+      "titre": "Source fictive 19",
+      "annee": 2019
+    }
+  },
+  {
+    "symptome_id": "SYM038",
+    "nom": "Symptome 38",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM039",
+    "nom": "Symptome 39",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2019
+    }
+  },
+  {
+    "symptome_id": "SYM040",
+    "nom": "Symptome 40",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC055",
+      "titre": "Source fictive 55",
+      "annee": 2024
+    }
+  },
+  {
+    "symptome_id": "SYM041",
+    "nom": "Symptome 41",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM042",
+    "nom": "Symptome 42",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC066",
+      "titre": "Source fictive 66",
+      "annee": 2022
+    }
+  },
+  {
+    "symptome_id": "SYM043",
+    "nom": "Symptome 43",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM044",
+    "nom": "Symptome 44",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM045",
+    "nom": "Symptome 45",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC077",
+      "titre": "Source fictive 77",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM046",
+    "nom": "Symptome 46",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2024
+    }
+  },
+  {
+    "symptome_id": "SYM047",
+    "nom": "Symptome 47",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2019
+    }
+  },
+  {
+    "symptome_id": "SYM048",
+    "nom": "Symptome 48",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC002",
+      "titre": "Source fictive 2",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM049",
+    "nom": "Symptome 49",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2019
+    }
+  },
+  {
+    "symptome_id": "SYM050",
+    "nom": "Symptome 50",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC015",
+      "titre": "Source fictive 15",
+      "annee": 2019
+    }
+  },
+  {
+    "symptome_id": "SYM051",
+    "nom": "Symptome 51",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2022
+    }
+  },
+  {
+    "symptome_id": "SYM052",
+    "nom": "Symptome 52",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2023
+    }
+  },
+  {
+    "symptome_id": "SYM053",
+    "nom": "Symptome 53",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC065",
+      "titre": "Source fictive 65",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM054",
+    "nom": "Symptome 54",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC065",
+      "titre": "Source fictive 65",
+      "annee": 2024
+    }
+  },
+  {
+    "symptome_id": "SYM055",
+    "nom": "Symptome 55",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2020
+    }
+  },
+  {
+    "symptome_id": "SYM056",
+    "nom": "Symptome 56",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2023
+    }
+  },
+  {
+    "symptome_id": "SYM057",
+    "nom": "Symptome 57",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC077",
+      "titre": "Source fictive 77",
+      "annee": 2020
+    }
+  },
+  {
+    "symptome_id": "SYM058",
+    "nom": "Symptome 58",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC003",
+      "titre": "Source fictive 3",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM059",
+    "nom": "Symptome 59",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC040",
+      "titre": "Source fictive 40",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM060",
+    "nom": "Symptome 60",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2024
+    }
+  },
+  {
+    "symptome_id": "SYM061",
+    "nom": "Symptome 61",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM062",
+    "nom": "Symptome 62",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2023
+    }
+  },
+  {
+    "symptome_id": "SYM063",
+    "nom": "Symptome 63",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM064",
+    "nom": "Symptome 64",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2017
+    }
+  },
+  {
+    "symptome_id": "SYM065",
+    "nom": "Symptome 65",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2024
+    }
+  },
+  {
+    "symptome_id": "SYM066",
+    "nom": "Symptome 66",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2023
+    }
+  },
+  {
+    "symptome_id": "SYM067",
+    "nom": "Symptome 67",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC040",
+      "titre": "Source fictive 40",
+      "annee": 2021
+    }
+  },
+  {
+    "symptome_id": "SYM068",
+    "nom": "Symptome 68",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2023
+    }
+  },
+  {
+    "symptome_id": "SYM069",
+    "nom": "Symptome 69",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC016",
+      "titre": "Source fictive 16",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM070",
+    "nom": "Symptome 70",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2020
+    }
+  },
+  {
+    "symptome_id": "SYM071",
+    "nom": "Symptome 71",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2023
+    }
+  },
+  {
+    "symptome_id": "SYM072",
+    "nom": "Symptome 72",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM073",
+    "nom": "Symptome 73",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM074",
+    "nom": "Symptome 74",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC030",
+      "titre": "Source fictive 30",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM075",
+    "nom": "Symptome 75",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM076",
+    "nom": "Symptome 76",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2019
+    }
+  },
+  {
+    "symptome_id": "SYM077",
+    "nom": "Symptome 77",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2023
+    }
+  },
+  {
+    "symptome_id": "SYM078",
+    "nom": "Symptome 78",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2024
+    }
+  },
+  {
+    "symptome_id": "SYM079",
+    "nom": "Symptome 79",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2022
+    }
+  },
+  {
+    "symptome_id": "SYM080",
+    "nom": "Symptome 80",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC025",
+      "titre": "Source fictive 25",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM081",
+    "nom": "Symptome 81",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2020
+    }
+  },
+  {
+    "symptome_id": "SYM082",
+    "nom": "Symptome 82",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2022
+    }
+  },
+  {
+    "symptome_id": "SYM083",
+    "nom": "Symptome 83",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM084",
+    "nom": "Symptome 84",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM085",
+    "nom": "Symptome 85",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC025",
+      "titre": "Source fictive 25",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM086",
+    "nom": "Symptome 86",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2017
+    }
+  },
+  {
+    "symptome_id": "SYM087",
+    "nom": "Symptome 87",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC024",
+      "titre": "Source fictive 24",
+      "annee": 2019
+    }
+  },
+  {
+    "symptome_id": "SYM088",
+    "nom": "Symptome 88",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM089",
+    "nom": "Symptome 89",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM090",
+    "nom": "Symptome 90",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM091",
+    "nom": "Symptome 91",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2017
+    }
+  },
+  {
+    "symptome_id": "SYM092",
+    "nom": "Symptome 92",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC063",
+      "titre": "Source fictive 63",
+      "annee": 2022
+    }
+  },
+  {
+    "symptome_id": "SYM093",
+    "nom": "Symptome 93",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC052",
+      "titre": "Source fictive 52",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM094",
+    "nom": "Symptome 94",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM095",
+    "nom": "Symptome 95",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2022
+    }
+  },
+  {
+    "symptome_id": "SYM096",
+    "nom": "Symptome 96",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC055",
+      "titre": "Source fictive 55",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM097",
+    "nom": "Symptome 97",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC063",
+      "titre": "Source fictive 63",
+      "annee": 2017
+    }
+  },
+  {
+    "symptome_id": "SYM098",
+    "nom": "Symptome 98",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM099",
+    "nom": "Symptome 99",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM100",
+    "nom": "Symptome 100",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC008",
+      "titre": "Source fictive 8",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM101",
+    "nom": "Symptome 101",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC008",
+      "titre": "Source fictive 8",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM102",
+    "nom": "Symptome 102",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC062",
+      "titre": "Source fictive 62",
+      "annee": 2023
+    }
+  },
+  {
+    "symptome_id": "SYM103",
+    "nom": "Symptome 103",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM104",
+    "nom": "Symptome 104",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2017
+    }
+  },
+  {
+    "symptome_id": "SYM105",
+    "nom": "Symptome 105",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC077",
+      "titre": "Source fictive 77",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM106",
+    "nom": "Symptome 106",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC052",
+      "titre": "Source fictive 52",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM107",
+    "nom": "Symptome 107",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2024
+    }
+  },
+  {
+    "symptome_id": "SYM108",
+    "nom": "Symptome 108",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC006",
+      "titre": "Source fictive 6",
+      "annee": 2024
+    }
+  },
+  {
+    "symptome_id": "SYM109",
+    "nom": "Symptome 109",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM110",
+    "nom": "Symptome 110",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC073",
+      "titre": "Source fictive 73",
+      "annee": 2023
+    }
+  },
+  {
+    "symptome_id": "SYM111",
+    "nom": "Symptome 111",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM112",
+    "nom": "Symptome 112",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2019
+    }
+  },
+  {
+    "symptome_id": "SYM113",
+    "nom": "Symptome 113",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM114",
+    "nom": "Symptome 114",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC059",
+      "titre": "Source fictive 59",
+      "annee": 2020
+    }
+  },
+  {
+    "symptome_id": "SYM115",
+    "nom": "Symptome 115",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC002",
+      "titre": "Source fictive 2",
+      "annee": 2022
+    }
+  },
+  {
+    "symptome_id": "SYM116",
+    "nom": "Symptome 116",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC073",
+      "titre": "Source fictive 73",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM117",
+    "nom": "Symptome 117",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM118",
+    "nom": "Symptome 118",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2017
+    }
+  },
+  {
+    "symptome_id": "SYM119",
+    "nom": "Symptome 119",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM120",
+    "nom": "Symptome 120",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC037",
+      "titre": "Source fictive 37",
+      "annee": 2017
+    }
+  },
+  {
+    "symptome_id": "SYM121",
+    "nom": "Symptome 121",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM122",
+    "nom": "Symptome 122",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC079",
+      "titre": "Source fictive 79",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM123",
+    "nom": "Symptome 123",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC002",
+      "titre": "Source fictive 2",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM124",
+    "nom": "Symptome 124",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC039",
+      "titre": "Source fictive 39",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM125",
+    "nom": "Symptome 125",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2019
+    }
+  },
+  {
+    "symptome_id": "SYM126",
+    "nom": "Symptome 126",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM127",
+    "nom": "Symptome 127",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2019
+    }
+  },
+  {
+    "symptome_id": "SYM128",
+    "nom": "Symptome 128",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC078",
+      "titre": "Source fictive 78",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM129",
+    "nom": "Symptome 129",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC027",
+      "titre": "Source fictive 27",
+      "annee": 2025
+    }
+  },
+  {
+    "symptome_id": "SYM130",
+    "nom": "Symptome 130",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC065",
+      "titre": "Source fictive 65",
+      "annee": 2022
+    }
+  },
+  {
+    "symptome_id": "SYM131",
+    "nom": "Symptome 131",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2016
+    }
+  },
+  {
+    "symptome_id": "SYM132",
+    "nom": "Symptome 132",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM133",
+    "nom": "Symptome 133",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2017
+    }
+  },
+  {
+    "symptome_id": "SYM134",
+    "nom": "Symptome 134",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM135",
+    "nom": "Symptome 135",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM136",
+    "nom": "Symptome 136",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM137",
+    "nom": "Symptome 137",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2026
+    }
+  },
+  {
+    "symptome_id": "SYM138",
+    "nom": "Symptome 138",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM139",
+    "nom": "Symptome 139",
+    "zone_corps": "abdomen",
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2023
+    }
+  },
+  {
+    "symptome_id": "SYM140",
+    "nom": "Symptome 140",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2017
+    }
+  },
+  {
+    "symptome_id": "SYM141",
+    "nom": "Symptome 141",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC040",
+      "titre": "Source fictive 40",
+      "annee": 2020
+    }
+  },
+  {
+    "symptome_id": "SYM142",
+    "nom": "Symptome 142",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC046",
+      "titre": "Source fictive 46",
+      "annee": 2018
+    }
+  },
+  {
+    "symptome_id": "SYM143",
+    "nom": "Symptome 143",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2020
+    }
+  },
+  {
+    "symptome_id": "SYM144",
+    "nom": "Symptome 144",
+    "zone_corps": "peau",
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2024
+    }
+  },
+  {
+    "symptome_id": "SYM145",
+    "nom": "Symptome 145",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2017
+    }
+  },
+  {
+    "symptome_id": "SYM146",
+    "nom": "Symptome 146",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM147",
+    "nom": "Symptome 147",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2021
+    }
+  },
+  {
+    "symptome_id": "SYM148",
+    "nom": "Symptome 148",
+    "zone_corps": "thorax",
+    "source": {
+      "source_id": "SRC035",
+      "titre": "Source fictive 35",
+      "annee": 2017
+    }
+  },
+  {
+    "symptome_id": "SYM149",
+    "nom": "Symptome 149",
+    "zone_corps": "tete",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2015
+    }
+  },
+  {
+    "symptome_id": "SYM150",
+    "nom": "Symptome 150",
+    "zone_corps": "membres",
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2018
+    }
+  }
+]

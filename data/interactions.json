@@ -1,0 +1,7202 @@
+[
+  {
+    "interaction_id": "INT0001",
+    "medicament_a": "MED041",
+    "medicament_b": "MED141",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC061",
+      "titre": "Source fictive 61",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0002",
+    "medicament_a": "MED052",
+    "medicament_b": "MED074",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC037",
+      "titre": "Source fictive 37",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0003",
+    "medicament_a": "MED016",
+    "medicament_b": "MED023",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0004",
+    "medicament_a": "MED010",
+    "medicament_b": "MED137",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0005",
+    "medicament_a": "MED010",
+    "medicament_b": "MED102",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC024",
+      "titre": "Source fictive 24",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0006",
+    "medicament_a": "MED010",
+    "medicament_b": "MED075",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC039",
+      "titre": "Source fictive 39",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0007",
+    "medicament_a": "MED028",
+    "medicament_b": "MED086",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC059",
+      "titre": "Source fictive 59",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0008",
+    "medicament_a": "MED135",
+    "medicament_b": "MED140",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0009",
+    "medicament_a": "MED070",
+    "medicament_b": "MED120",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC015",
+      "titre": "Source fictive 15",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0010",
+    "medicament_a": "MED042",
+    "medicament_b": "MED118",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC033",
+      "titre": "Source fictive 33",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0011",
+    "medicament_a": "MED004",
+    "medicament_b": "MED048",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0012",
+    "medicament_a": "MED050",
+    "medicament_b": "MED146",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC079",
+      "titre": "Source fictive 79",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0013",
+    "medicament_a": "MED104",
+    "medicament_b": "MED110",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0014",
+    "medicament_a": "MED025",
+    "medicament_b": "MED103",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0015",
+    "medicament_a": "MED064",
+    "medicament_b": "MED083",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0016",
+    "medicament_a": "MED061",
+    "medicament_b": "MED115",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0017",
+    "medicament_a": "MED147",
+    "medicament_b": "MED150",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0018",
+    "medicament_a": "MED061",
+    "medicament_b": "MED093",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC016",
+      "titre": "Source fictive 16",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0019",
+    "medicament_a": "MED041",
+    "medicament_b": "MED079",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC065",
+      "titre": "Source fictive 65",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0020",
+    "medicament_a": "MED031",
+    "medicament_b": "MED080",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0021",
+    "medicament_a": "MED035",
+    "medicament_b": "MED057",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0022",
+    "medicament_a": "MED096",
+    "medicament_b": "MED107",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0023",
+    "medicament_a": "MED056",
+    "medicament_b": "MED138",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC077",
+      "titre": "Source fictive 77",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0024",
+    "medicament_a": "MED115",
+    "medicament_b": "MED135",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0025",
+    "medicament_a": "MED029",
+    "medicament_b": "MED145",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0026",
+    "medicament_a": "MED052",
+    "medicament_b": "MED147",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0027",
+    "medicament_a": "MED084",
+    "medicament_b": "MED134",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC015",
+      "titre": "Source fictive 15",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0028",
+    "medicament_a": "MED053",
+    "medicament_b": "MED150",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0029",
+    "medicament_a": "MED015",
+    "medicament_b": "MED115",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0030",
+    "medicament_a": "MED107",
+    "medicament_b": "MED117",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC008",
+      "titre": "Source fictive 8",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0031",
+    "medicament_a": "MED079",
+    "medicament_b": "MED119",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC003",
+      "titre": "Source fictive 3",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0032",
+    "medicament_a": "MED001",
+    "medicament_b": "MED066",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0033",
+    "medicament_a": "MED012",
+    "medicament_b": "MED019",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC045",
+      "titre": "Source fictive 45",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0034",
+    "medicament_a": "MED017",
+    "medicament_b": "MED139",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0035",
+    "medicament_a": "MED009",
+    "medicament_b": "MED074",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC024",
+      "titre": "Source fictive 24",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0036",
+    "medicament_a": "MED096",
+    "medicament_b": "MED108",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0037",
+    "medicament_a": "MED021",
+    "medicament_b": "MED097",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0038",
+    "medicament_a": "MED031",
+    "medicament_b": "MED090",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0039",
+    "medicament_a": "MED033",
+    "medicament_b": "MED136",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0040",
+    "medicament_a": "MED006",
+    "medicament_b": "MED077",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0041",
+    "medicament_a": "MED098",
+    "medicament_b": "MED137",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0042",
+    "medicament_a": "MED040",
+    "medicament_b": "MED089",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC025",
+      "titre": "Source fictive 25",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0043",
+    "medicament_a": "MED009",
+    "medicament_b": "MED029",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0044",
+    "medicament_a": "MED005",
+    "medicament_b": "MED062",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0045",
+    "medicament_a": "MED009",
+    "medicament_b": "MED115",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0046",
+    "medicament_a": "MED012",
+    "medicament_b": "MED103",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC030",
+      "titre": "Source fictive 30",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0047",
+    "medicament_a": "MED015",
+    "medicament_b": "MED056",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC065",
+      "titre": "Source fictive 65",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0048",
+    "medicament_a": "MED060",
+    "medicament_b": "MED148",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0049",
+    "medicament_a": "MED061",
+    "medicament_b": "MED083",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC019",
+      "titre": "Source fictive 19",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0050",
+    "medicament_a": "MED057",
+    "medicament_b": "MED134",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC039",
+      "titre": "Source fictive 39",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0051",
+    "medicament_a": "MED016",
+    "medicament_b": "MED143",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC023",
+      "titre": "Source fictive 23",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0052",
+    "medicament_a": "MED110",
+    "medicament_b": "MED143",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0053",
+    "medicament_a": "MED098",
+    "medicament_b": "MED135",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0054",
+    "medicament_a": "MED039",
+    "medicament_b": "MED077",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC024",
+      "titre": "Source fictive 24",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0055",
+    "medicament_a": "MED062",
+    "medicament_b": "MED122",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC039",
+      "titre": "Source fictive 39",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0056",
+    "medicament_a": "MED037",
+    "medicament_b": "MED119",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0057",
+    "medicament_a": "MED107",
+    "medicament_b": "MED143",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0058",
+    "medicament_a": "MED063",
+    "medicament_b": "MED066",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0059",
+    "medicament_a": "MED021",
+    "medicament_b": "MED116",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0060",
+    "medicament_a": "MED014",
+    "medicament_b": "MED049",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0061",
+    "medicament_a": "MED011",
+    "medicament_b": "MED019",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0062",
+    "medicament_a": "MED056",
+    "medicament_b": "MED144",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC027",
+      "titre": "Source fictive 27",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0063",
+    "medicament_a": "MED004",
+    "medicament_b": "MED078",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC025",
+      "titre": "Source fictive 25",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0064",
+    "medicament_a": "MED031",
+    "medicament_b": "MED123",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC078",
+      "titre": "Source fictive 78",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0065",
+    "medicament_a": "MED053",
+    "medicament_b": "MED102",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0066",
+    "medicament_a": "MED073",
+    "medicament_b": "MED098",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0067",
+    "medicament_a": "MED079",
+    "medicament_b": "MED092",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0068",
+    "medicament_a": "MED120",
+    "medicament_b": "MED128",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC061",
+      "titre": "Source fictive 61",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0069",
+    "medicament_a": "MED053",
+    "medicament_b": "MED095",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0070",
+    "medicament_a": "MED057",
+    "medicament_b": "MED145",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC019",
+      "titre": "Source fictive 19",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0071",
+    "medicament_a": "MED067",
+    "medicament_b": "MED142",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0072",
+    "medicament_a": "MED076",
+    "medicament_b": "MED107",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC026",
+      "titre": "Source fictive 26",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0073",
+    "medicament_a": "MED059",
+    "medicament_b": "MED098",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0074",
+    "medicament_a": "MED087",
+    "medicament_b": "MED141",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC063",
+      "titre": "Source fictive 63",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0075",
+    "medicament_a": "MED118",
+    "medicament_b": "MED126",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC046",
+      "titre": "Source fictive 46",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0076",
+    "medicament_a": "MED036",
+    "medicament_b": "MED140",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC024",
+      "titre": "Source fictive 24",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0077",
+    "medicament_a": "MED016",
+    "medicament_b": "MED135",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0078",
+    "medicament_a": "MED002",
+    "medicament_b": "MED013",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0079",
+    "medicament_a": "MED018",
+    "medicament_b": "MED060",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0080",
+    "medicament_a": "MED056",
+    "medicament_b": "MED130",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0081",
+    "medicament_a": "MED124",
+    "medicament_b": "MED125",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC001",
+      "titre": "Source fictive 1",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0082",
+    "medicament_a": "MED106",
+    "medicament_b": "MED142",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC003",
+      "titre": "Source fictive 3",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0083",
+    "medicament_a": "MED071",
+    "medicament_b": "MED138",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC003",
+      "titre": "Source fictive 3",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0084",
+    "medicament_a": "MED046",
+    "medicament_b": "MED111",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0085",
+    "medicament_a": "MED039",
+    "medicament_b": "MED062",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0086",
+    "medicament_a": "MED065",
+    "medicament_b": "MED091",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC051",
+      "titre": "Source fictive 51",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0087",
+    "medicament_a": "MED096",
+    "medicament_b": "MED104",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC073",
+      "titre": "Source fictive 73",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0088",
+    "medicament_a": "MED058",
+    "medicament_b": "MED077",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0089",
+    "medicament_a": "MED009",
+    "medicament_b": "MED024",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0090",
+    "medicament_a": "MED122",
+    "medicament_b": "MED142",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC002",
+      "titre": "Source fictive 2",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0091",
+    "medicament_a": "MED022",
+    "medicament_b": "MED044",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0092",
+    "medicament_a": "MED085",
+    "medicament_b": "MED145",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0093",
+    "medicament_a": "MED055",
+    "medicament_b": "MED059",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC073",
+      "titre": "Source fictive 73",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0094",
+    "medicament_a": "MED012",
+    "medicament_b": "MED070",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0095",
+    "medicament_a": "MED009",
+    "medicament_b": "MED145",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0096",
+    "medicament_a": "MED037",
+    "medicament_b": "MED054",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC051",
+      "titre": "Source fictive 51",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0097",
+    "medicament_a": "MED042",
+    "medicament_b": "MED077",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0098",
+    "medicament_a": "MED100",
+    "medicament_b": "MED139",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC050",
+      "titre": "Source fictive 50",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0099",
+    "medicament_a": "MED021",
+    "medicament_b": "MED036",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC045",
+      "titre": "Source fictive 45",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0100",
+    "medicament_a": "MED026",
+    "medicament_b": "MED112",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0101",
+    "medicament_a": "MED084",
+    "medicament_b": "MED102",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC035",
+      "titre": "Source fictive 35",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0102",
+    "medicament_a": "MED059",
+    "medicament_b": "MED126",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0103",
+    "medicament_a": "MED048",
+    "medicament_b": "MED111",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0104",
+    "medicament_a": "MED022",
+    "medicament_b": "MED098",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0105",
+    "medicament_a": "MED019",
+    "medicament_b": "MED022",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0106",
+    "medicament_a": "MED040",
+    "medicament_b": "MED100",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0107",
+    "medicament_a": "MED002",
+    "medicament_b": "MED024",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0108",
+    "medicament_a": "MED027",
+    "medicament_b": "MED070",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0109",
+    "medicament_a": "MED111",
+    "medicament_b": "MED115",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0110",
+    "medicament_a": "MED027",
+    "medicament_b": "MED105",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0111",
+    "medicament_a": "MED024",
+    "medicament_b": "MED142",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC077",
+      "titre": "Source fictive 77",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0112",
+    "medicament_a": "MED004",
+    "medicament_b": "MED099",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0113",
+    "medicament_a": "MED022",
+    "medicament_b": "MED144",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0114",
+    "medicament_a": "MED044",
+    "medicament_b": "MED098",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0115",
+    "medicament_a": "MED069",
+    "medicament_b": "MED078",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC019",
+      "titre": "Source fictive 19",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0116",
+    "medicament_a": "MED043",
+    "medicament_b": "MED112",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0117",
+    "medicament_a": "MED020",
+    "medicament_b": "MED124",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC033",
+      "titre": "Source fictive 33",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0118",
+    "medicament_a": "MED051",
+    "medicament_b": "MED127",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0119",
+    "medicament_a": "MED002",
+    "medicament_b": "MED078",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0120",
+    "medicament_a": "MED085",
+    "medicament_b": "MED098",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0121",
+    "medicament_a": "MED035",
+    "medicament_b": "MED077",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC078",
+      "titre": "Source fictive 78",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0122",
+    "medicament_a": "MED052",
+    "medicament_b": "MED123",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC023",
+      "titre": "Source fictive 23",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0123",
+    "medicament_a": "MED075",
+    "medicament_b": "MED082",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC063",
+      "titre": "Source fictive 63",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0124",
+    "medicament_a": "MED063",
+    "medicament_b": "MED084",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0125",
+    "medicament_a": "MED030",
+    "medicament_b": "MED094",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC026",
+      "titre": "Source fictive 26",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0126",
+    "medicament_a": "MED047",
+    "medicament_b": "MED140",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0127",
+    "medicament_a": "MED054",
+    "medicament_b": "MED119",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0128",
+    "medicament_a": "MED018",
+    "medicament_b": "MED105",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC064",
+      "titre": "Source fictive 64",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0129",
+    "medicament_a": "MED062",
+    "medicament_b": "MED078",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0130",
+    "medicament_a": "MED097",
+    "medicament_b": "MED109",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0131",
+    "medicament_a": "MED123",
+    "medicament_b": "MED150",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0132",
+    "medicament_a": "MED108",
+    "medicament_b": "MED140",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0133",
+    "medicament_a": "MED022",
+    "medicament_b": "MED138",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0134",
+    "medicament_a": "MED043",
+    "medicament_b": "MED091",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC079",
+      "titre": "Source fictive 79",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0135",
+    "medicament_a": "MED103",
+    "medicament_b": "MED145",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0136",
+    "medicament_a": "MED003",
+    "medicament_b": "MED026",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0137",
+    "medicament_a": "MED133",
+    "medicament_b": "MED143",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0138",
+    "medicament_a": "MED096",
+    "medicament_b": "MED115",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC060",
+      "titre": "Source fictive 60",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0139",
+    "medicament_a": "MED039",
+    "medicament_b": "MED129",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC004",
+      "titre": "Source fictive 4",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0140",
+    "medicament_a": "MED027",
+    "medicament_b": "MED076",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0141",
+    "medicament_a": "MED037",
+    "medicament_b": "MED090",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0142",
+    "medicament_a": "MED053",
+    "medicament_b": "MED134",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC045",
+      "titre": "Source fictive 45",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0143",
+    "medicament_a": "MED025",
+    "medicament_b": "MED113",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0144",
+    "medicament_a": "MED018",
+    "medicament_b": "MED077",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC015",
+      "titre": "Source fictive 15",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0145",
+    "medicament_a": "MED028",
+    "medicament_b": "MED088",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0146",
+    "medicament_a": "MED063",
+    "medicament_b": "MED133",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0147",
+    "medicament_a": "MED085",
+    "medicament_b": "MED144",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC060",
+      "titre": "Source fictive 60",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0148",
+    "medicament_a": "MED048",
+    "medicament_b": "MED104",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0149",
+    "medicament_a": "MED008",
+    "medicament_b": "MED051",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0150",
+    "medicament_a": "MED002",
+    "medicament_b": "MED100",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0151",
+    "medicament_a": "MED017",
+    "medicament_b": "MED072",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0152",
+    "medicament_a": "MED048",
+    "medicament_b": "MED094",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC026",
+      "titre": "Source fictive 26",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0153",
+    "medicament_a": "MED030",
+    "medicament_b": "MED068",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC063",
+      "titre": "Source fictive 63",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0154",
+    "medicament_a": "MED081",
+    "medicament_b": "MED100",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC051",
+      "titre": "Source fictive 51",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0155",
+    "medicament_a": "MED030",
+    "medicament_b": "MED090",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC059",
+      "titre": "Source fictive 59",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0156",
+    "medicament_a": "MED045",
+    "medicament_b": "MED077",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0157",
+    "medicament_a": "MED035",
+    "medicament_b": "MED081",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0158",
+    "medicament_a": "MED030",
+    "medicament_b": "MED047",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC019",
+      "titre": "Source fictive 19",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0159",
+    "medicament_a": "MED100",
+    "medicament_b": "MED108",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0160",
+    "medicament_a": "MED099",
+    "medicament_b": "MED109",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC063",
+      "titre": "Source fictive 63",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0161",
+    "medicament_a": "MED045",
+    "medicament_b": "MED138",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0162",
+    "medicament_a": "MED036",
+    "medicament_b": "MED074",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0163",
+    "medicament_a": "MED014",
+    "medicament_b": "MED092",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC063",
+      "titre": "Source fictive 63",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0164",
+    "medicament_a": "MED050",
+    "medicament_b": "MED099",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC065",
+      "titre": "Source fictive 65",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0165",
+    "medicament_a": "MED105",
+    "medicament_b": "MED127",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC063",
+      "titre": "Source fictive 63",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0166",
+    "medicament_a": "MED114",
+    "medicament_b": "MED126",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0167",
+    "medicament_a": "MED008",
+    "medicament_b": "MED057",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC005",
+      "titre": "Source fictive 5",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0168",
+    "medicament_a": "MED058",
+    "medicament_b": "MED138",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0169",
+    "medicament_a": "MED127",
+    "medicament_b": "MED145",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC066",
+      "titre": "Source fictive 66",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0170",
+    "medicament_a": "MED030",
+    "medicament_b": "MED147",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0171",
+    "medicament_a": "MED011",
+    "medicament_b": "MED139",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0172",
+    "medicament_a": "MED056",
+    "medicament_b": "MED109",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0173",
+    "medicament_a": "MED009",
+    "medicament_b": "MED116",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC045",
+      "titre": "Source fictive 45",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0174",
+    "medicament_a": "MED031",
+    "medicament_b": "MED113",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC027",
+      "titre": "Source fictive 27",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0175",
+    "medicament_a": "MED090",
+    "medicament_b": "MED110",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC079",
+      "titre": "Source fictive 79",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0176",
+    "medicament_a": "MED016",
+    "medicament_b": "MED053",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC045",
+      "titre": "Source fictive 45",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0177",
+    "medicament_a": "MED072",
+    "medicament_b": "MED138",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0178",
+    "medicament_a": "MED075",
+    "medicament_b": "MED147",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC066",
+      "titre": "Source fictive 66",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0179",
+    "medicament_a": "MED025",
+    "medicament_b": "MED035",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC008",
+      "titre": "Source fictive 8",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0180",
+    "medicament_a": "MED033",
+    "medicament_b": "MED034",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC019",
+      "titre": "Source fictive 19",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0181",
+    "medicament_a": "MED101",
+    "medicament_b": "MED126",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0182",
+    "medicament_a": "MED069",
+    "medicament_b": "MED107",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0183",
+    "medicament_a": "MED024",
+    "medicament_b": "MED104",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0184",
+    "medicament_a": "MED095",
+    "medicament_b": "MED117",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0185",
+    "medicament_a": "MED001",
+    "medicament_b": "MED024",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC059",
+      "titre": "Source fictive 59",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0186",
+    "medicament_a": "MED017",
+    "medicament_b": "MED092",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC051",
+      "titre": "Source fictive 51",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0187",
+    "medicament_a": "MED055",
+    "medicament_b": "MED110",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC035",
+      "titre": "Source fictive 35",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0188",
+    "medicament_a": "MED073",
+    "medicament_b": "MED087",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0189",
+    "medicament_a": "MED125",
+    "medicament_b": "MED145",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0190",
+    "medicament_a": "MED026",
+    "medicament_b": "MED118",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC016",
+      "titre": "Source fictive 16",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0191",
+    "medicament_a": "MED113",
+    "medicament_b": "MED117",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC055",
+      "titre": "Source fictive 55",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0192",
+    "medicament_a": "MED034",
+    "medicament_b": "MED078",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0193",
+    "medicament_a": "MED065",
+    "medicament_b": "MED093",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0194",
+    "medicament_a": "MED014",
+    "medicament_b": "MED043",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC040",
+      "titre": "Source fictive 40",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0195",
+    "medicament_a": "MED060",
+    "medicament_b": "MED110",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0196",
+    "medicament_a": "MED001",
+    "medicament_b": "MED025",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC062",
+      "titre": "Source fictive 62",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0197",
+    "medicament_a": "MED034",
+    "medicament_b": "MED058",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0198",
+    "medicament_a": "MED003",
+    "medicament_b": "MED088",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC055",
+      "titre": "Source fictive 55",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0199",
+    "medicament_a": "MED034",
+    "medicament_b": "MED123",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC030",
+      "titre": "Source fictive 30",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0200",
+    "medicament_a": "MED023",
+    "medicament_b": "MED027",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0201",
+    "medicament_a": "MED036",
+    "medicament_b": "MED077",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0202",
+    "medicament_a": "MED018",
+    "medicament_b": "MED037",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC073",
+      "titre": "Source fictive 73",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0203",
+    "medicament_a": "MED043",
+    "medicament_b": "MED113",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0204",
+    "medicament_a": "MED039",
+    "medicament_b": "MED106",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0205",
+    "medicament_a": "MED023",
+    "medicament_b": "MED026",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC016",
+      "titre": "Source fictive 16",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0206",
+    "medicament_a": "MED090",
+    "medicament_b": "MED099",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0207",
+    "medicament_a": "MED064",
+    "medicament_b": "MED071",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0208",
+    "medicament_a": "MED073",
+    "medicament_b": "MED142",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC004",
+      "titre": "Source fictive 4",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0209",
+    "medicament_a": "MED053",
+    "medicament_b": "MED078",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC078",
+      "titre": "Source fictive 78",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0210",
+    "medicament_a": "MED049",
+    "medicament_b": "MED101",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0211",
+    "medicament_a": "MED099",
+    "medicament_b": "MED127",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0212",
+    "medicament_a": "MED019",
+    "medicament_b": "MED136",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0213",
+    "medicament_a": "MED034",
+    "medicament_b": "MED100",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0214",
+    "medicament_a": "MED045",
+    "medicament_b": "MED140",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0215",
+    "medicament_a": "MED004",
+    "medicament_b": "MED018",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0216",
+    "medicament_a": "MED016",
+    "medicament_b": "MED102",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC037",
+      "titre": "Source fictive 37",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0217",
+    "medicament_a": "MED107",
+    "medicament_b": "MED129",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC052",
+      "titre": "Source fictive 52",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0218",
+    "medicament_a": "MED040",
+    "medicament_b": "MED138",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0219",
+    "medicament_a": "MED021",
+    "medicament_b": "MED131",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0220",
+    "medicament_a": "MED084",
+    "medicament_b": "MED101",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0221",
+    "medicament_a": "MED062",
+    "medicament_b": "MED112",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0222",
+    "medicament_a": "MED030",
+    "medicament_b": "MED112",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC079",
+      "titre": "Source fictive 79",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0223",
+    "medicament_a": "MED015",
+    "medicament_b": "MED080",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC023",
+      "titre": "Source fictive 23",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0224",
+    "medicament_a": "MED004",
+    "medicament_b": "MED036",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC002",
+      "titre": "Source fictive 2",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0225",
+    "medicament_a": "MED089",
+    "medicament_b": "MED128",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC067",
+      "titre": "Source fictive 67",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0226",
+    "medicament_a": "MED043",
+    "medicament_b": "MED067",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0227",
+    "medicament_a": "MED031",
+    "medicament_b": "MED069",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0228",
+    "medicament_a": "MED070",
+    "medicament_b": "MED135",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0229",
+    "medicament_a": "MED020",
+    "medicament_b": "MED148",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC059",
+      "titre": "Source fictive 59",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0230",
+    "medicament_a": "MED015",
+    "medicament_b": "MED093",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC073",
+      "titre": "Source fictive 73",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0231",
+    "medicament_a": "MED041",
+    "medicament_b": "MED095",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0232",
+    "medicament_a": "MED030",
+    "medicament_b": "MED059",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC066",
+      "titre": "Source fictive 66",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0233",
+    "medicament_a": "MED004",
+    "medicament_b": "MED012",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC006",
+      "titre": "Source fictive 6",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0234",
+    "medicament_a": "MED094",
+    "medicament_b": "MED099",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC023",
+      "titre": "Source fictive 23",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0235",
+    "medicament_a": "MED108",
+    "medicament_b": "MED142",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0236",
+    "medicament_a": "MED082",
+    "medicament_b": "MED107",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0237",
+    "medicament_a": "MED031",
+    "medicament_b": "MED096",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0238",
+    "medicament_a": "MED058",
+    "medicament_b": "MED133",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC052",
+      "titre": "Source fictive 52",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0239",
+    "medicament_a": "MED073",
+    "medicament_b": "MED120",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0240",
+    "medicament_a": "MED117",
+    "medicament_b": "MED142",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0241",
+    "medicament_a": "MED075",
+    "medicament_b": "MED145",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0242",
+    "medicament_a": "MED095",
+    "medicament_b": "MED119",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC064",
+      "titre": "Source fictive 64",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0243",
+    "medicament_a": "MED063",
+    "medicament_b": "MED140",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC001",
+      "titre": "Source fictive 1",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0244",
+    "medicament_a": "MED007",
+    "medicament_b": "MED060",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC045",
+      "titre": "Source fictive 45",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0245",
+    "medicament_a": "MED003",
+    "medicament_b": "MED086",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0246",
+    "medicament_a": "MED027",
+    "medicament_b": "MED079",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0247",
+    "medicament_a": "MED108",
+    "medicament_b": "MED126",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC019",
+      "titre": "Source fictive 19",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0248",
+    "medicament_a": "MED024",
+    "medicament_b": "MED072",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC030",
+      "titre": "Source fictive 30",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0249",
+    "medicament_a": "MED096",
+    "medicament_b": "MED106",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0250",
+    "medicament_a": "MED025",
+    "medicament_b": "MED130",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC051",
+      "titre": "Source fictive 51",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0251",
+    "medicament_a": "MED016",
+    "medicament_b": "MED146",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0252",
+    "medicament_a": "MED067",
+    "medicament_b": "MED075",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC051",
+      "titre": "Source fictive 51",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0253",
+    "medicament_a": "MED082",
+    "medicament_b": "MED084",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC035",
+      "titre": "Source fictive 35",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0254",
+    "medicament_a": "MED020",
+    "medicament_b": "MED052",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0255",
+    "medicament_a": "MED028",
+    "medicament_b": "MED040",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0256",
+    "medicament_a": "MED081",
+    "medicament_b": "MED105",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0257",
+    "medicament_a": "MED054",
+    "medicament_b": "MED116",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC060",
+      "titre": "Source fictive 60",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0258",
+    "medicament_a": "MED024",
+    "medicament_b": "MED031",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC039",
+      "titre": "Source fictive 39",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0259",
+    "medicament_a": "MED011",
+    "medicament_b": "MED056",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC019",
+      "titre": "Source fictive 19",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0260",
+    "medicament_a": "MED064",
+    "medicament_b": "MED092",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC066",
+      "titre": "Source fictive 66",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0261",
+    "medicament_a": "MED067",
+    "medicament_b": "MED077",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC004",
+      "titre": "Source fictive 4",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0262",
+    "medicament_a": "MED116",
+    "medicament_b": "MED143",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0263",
+    "medicament_a": "MED025",
+    "medicament_b": "MED119",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0264",
+    "medicament_a": "MED004",
+    "medicament_b": "MED016",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0265",
+    "medicament_a": "MED096",
+    "medicament_b": "MED103",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0266",
+    "medicament_a": "MED020",
+    "medicament_b": "MED067",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0267",
+    "medicament_a": "MED033",
+    "medicament_b": "MED114",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0268",
+    "medicament_a": "MED011",
+    "medicament_b": "MED119",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0269",
+    "medicament_a": "MED102",
+    "medicament_b": "MED111",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC004",
+      "titre": "Source fictive 4",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0270",
+    "medicament_a": "MED045",
+    "medicament_b": "MED110",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0271",
+    "medicament_a": "MED071",
+    "medicament_b": "MED072",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0272",
+    "medicament_a": "MED063",
+    "medicament_b": "MED076",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0273",
+    "medicament_a": "MED016",
+    "medicament_b": "MED123",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0274",
+    "medicament_a": "MED036",
+    "medicament_b": "MED108",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0275",
+    "medicament_a": "MED005",
+    "medicament_b": "MED140",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC046",
+      "titre": "Source fictive 46",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0276",
+    "medicament_a": "MED125",
+    "medicament_b": "MED140",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC073",
+      "titre": "Source fictive 73",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0277",
+    "medicament_a": "MED083",
+    "medicament_b": "MED100",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC024",
+      "titre": "Source fictive 24",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0278",
+    "medicament_a": "MED057",
+    "medicament_b": "MED082",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0279",
+    "medicament_a": "MED121",
+    "medicament_b": "MED136",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0280",
+    "medicament_a": "MED026",
+    "medicament_b": "MED041",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0281",
+    "medicament_a": "MED015",
+    "medicament_b": "MED137",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0282",
+    "medicament_a": "MED045",
+    "medicament_b": "MED091",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0283",
+    "medicament_a": "MED082",
+    "medicament_b": "MED092",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC004",
+      "titre": "Source fictive 4",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0284",
+    "medicament_a": "MED091",
+    "medicament_b": "MED146",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC019",
+      "titre": "Source fictive 19",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0285",
+    "medicament_a": "MED049",
+    "medicament_b": "MED127",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC040",
+      "titre": "Source fictive 40",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0286",
+    "medicament_a": "MED010",
+    "medicament_b": "MED126",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC008",
+      "titre": "Source fictive 8",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0287",
+    "medicament_a": "MED006",
+    "medicament_b": "MED057",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC062",
+      "titre": "Source fictive 62",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0288",
+    "medicament_a": "MED052",
+    "medicament_b": "MED085",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0289",
+    "medicament_a": "MED046",
+    "medicament_b": "MED083",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC003",
+      "titre": "Source fictive 3",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0290",
+    "medicament_a": "MED029",
+    "medicament_b": "MED037",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0291",
+    "medicament_a": "MED096",
+    "medicament_b": "MED102",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0292",
+    "medicament_a": "MED078",
+    "medicament_b": "MED083",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0293",
+    "medicament_a": "MED112",
+    "medicament_b": "MED125",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0294",
+    "medicament_a": "MED092",
+    "medicament_b": "MED144",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0295",
+    "medicament_a": "MED079",
+    "medicament_b": "MED097",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0296",
+    "medicament_a": "MED001",
+    "medicament_b": "MED046",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0297",
+    "medicament_a": "MED009",
+    "medicament_b": "MED146",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC078",
+      "titre": "Source fictive 78",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0298",
+    "medicament_a": "MED027",
+    "medicament_b": "MED128",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0299",
+    "medicament_a": "MED020",
+    "medicament_b": "MED061",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0300",
+    "medicament_a": "MED023",
+    "medicament_b": "MED086",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC002",
+      "titre": "Source fictive 2",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0301",
+    "medicament_a": "MED054",
+    "medicament_b": "MED064",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0302",
+    "medicament_a": "MED028",
+    "medicament_b": "MED066",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC001",
+      "titre": "Source fictive 1",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0303",
+    "medicament_a": "MED099",
+    "medicament_b": "MED113",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0304",
+    "medicament_a": "MED106",
+    "medicament_b": "MED127",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC045",
+      "titre": "Source fictive 45",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0305",
+    "medicament_a": "MED026",
+    "medicament_b": "MED097",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0306",
+    "medicament_a": "MED042",
+    "medicament_b": "MED058",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0307",
+    "medicament_a": "MED006",
+    "medicament_b": "MED076",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0308",
+    "medicament_a": "MED019",
+    "medicament_b": "MED088",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0309",
+    "medicament_a": "MED020",
+    "medicament_b": "MED141",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0310",
+    "medicament_a": "MED008",
+    "medicament_b": "MED124",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0311",
+    "medicament_a": "MED041",
+    "medicament_b": "MED112",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0312",
+    "medicament_a": "MED049",
+    "medicament_b": "MED053",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0313",
+    "medicament_a": "MED068",
+    "medicament_b": "MED139",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC037",
+      "titre": "Source fictive 37",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0314",
+    "medicament_a": "MED025",
+    "medicament_b": "MED061",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC051",
+      "titre": "Source fictive 51",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0315",
+    "medicament_a": "MED126",
+    "medicament_b": "MED141",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0316",
+    "medicament_a": "MED001",
+    "medicament_b": "MED110",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0317",
+    "medicament_a": "MED007",
+    "medicament_b": "MED025",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0318",
+    "medicament_a": "MED021",
+    "medicament_b": "MED075",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC015",
+      "titre": "Source fictive 15",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0319",
+    "medicament_a": "MED102",
+    "medicament_b": "MED121",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0320",
+    "medicament_a": "MED100",
+    "medicament_b": "MED140",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0321",
+    "medicament_a": "MED048",
+    "medicament_b": "MED095",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC006",
+      "titre": "Source fictive 6",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0322",
+    "medicament_a": "MED113",
+    "medicament_b": "MED120",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0323",
+    "medicament_a": "MED016",
+    "medicament_b": "MED145",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0324",
+    "medicament_a": "MED089",
+    "medicament_b": "MED139",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0325",
+    "medicament_a": "MED016",
+    "medicament_b": "MED142",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC067",
+      "titre": "Source fictive 67",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0326",
+    "medicament_a": "MED122",
+    "medicament_b": "MED138",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0327",
+    "medicament_a": "MED021",
+    "medicament_b": "MED077",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC005",
+      "titre": "Source fictive 5",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0328",
+    "medicament_a": "MED133",
+    "medicament_b": "MED147",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0329",
+    "medicament_a": "MED031",
+    "medicament_b": "MED115",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0330",
+    "medicament_a": "MED033",
+    "medicament_b": "MED050",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC055",
+      "titre": "Source fictive 55",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0331",
+    "medicament_a": "MED052",
+    "medicament_b": "MED112",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC019",
+      "titre": "Source fictive 19",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0332",
+    "medicament_a": "MED067",
+    "medicament_b": "MED082",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0333",
+    "medicament_a": "MED100",
+    "medicament_b": "MED143",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0334",
+    "medicament_a": "MED071",
+    "medicament_b": "MED134",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC002",
+      "titre": "Source fictive 2",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0335",
+    "medicament_a": "MED108",
+    "medicament_b": "MED134",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0336",
+    "medicament_a": "MED038",
+    "medicament_b": "MED146",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0337",
+    "medicament_a": "MED028",
+    "medicament_b": "MED145",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC037",
+      "titre": "Source fictive 37",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0338",
+    "medicament_a": "MED089",
+    "medicament_b": "MED106",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC050",
+      "titre": "Source fictive 50",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0339",
+    "medicament_a": "MED125",
+    "medicament_b": "MED147",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC061",
+      "titre": "Source fictive 61",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0340",
+    "medicament_a": "MED045",
+    "medicament_b": "MED071",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC019",
+      "titre": "Source fictive 19",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0341",
+    "medicament_a": "MED010",
+    "medicament_b": "MED103",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0342",
+    "medicament_a": "MED013",
+    "medicament_b": "MED061",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC061",
+      "titre": "Source fictive 61",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0343",
+    "medicament_a": "MED006",
+    "medicament_b": "MED096",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC039",
+      "titre": "Source fictive 39",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0344",
+    "medicament_a": "MED072",
+    "medicament_b": "MED126",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0345",
+    "medicament_a": "MED083",
+    "medicament_b": "MED114",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0346",
+    "medicament_a": "MED023",
+    "medicament_b": "MED049",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0347",
+    "medicament_a": "MED125",
+    "medicament_b": "MED133",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC008",
+      "titre": "Source fictive 8",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0348",
+    "medicament_a": "MED017",
+    "medicament_b": "MED041",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC065",
+      "titre": "Source fictive 65",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0349",
+    "medicament_a": "MED035",
+    "medicament_b": "MED135",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC004",
+      "titre": "Source fictive 4",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0350",
+    "medicament_a": "MED050",
+    "medicament_b": "MED052",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0351",
+    "medicament_a": "MED013",
+    "medicament_b": "MED117",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC026",
+      "titre": "Source fictive 26",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0352",
+    "medicament_a": "MED102",
+    "medicament_b": "MED130",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC016",
+      "titre": "Source fictive 16",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0353",
+    "medicament_a": "MED008",
+    "medicament_b": "MED062",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC063",
+      "titre": "Source fictive 63",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0354",
+    "medicament_a": "MED046",
+    "medicament_b": "MED115",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0355",
+    "medicament_a": "MED089",
+    "medicament_b": "MED090",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0356",
+    "medicament_a": "MED024",
+    "medicament_b": "MED073",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC050",
+      "titre": "Source fictive 50",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0357",
+    "medicament_a": "MED042",
+    "medicament_b": "MED147",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0358",
+    "medicament_a": "MED053",
+    "medicament_b": "MED058",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0359",
+    "medicament_a": "MED003",
+    "medicament_b": "MED006",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0360",
+    "medicament_a": "MED003",
+    "medicament_b": "MED045",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC033",
+      "titre": "Source fictive 33",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0361",
+    "medicament_a": "MED071",
+    "medicament_b": "MED079",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0362",
+    "medicament_a": "MED065",
+    "medicament_b": "MED118",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC060",
+      "titre": "Source fictive 60",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0363",
+    "medicament_a": "MED102",
+    "medicament_b": "MED134",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0364",
+    "medicament_a": "MED096",
+    "medicament_b": "MED131",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC077",
+      "titre": "Source fictive 77",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0365",
+    "medicament_a": "MED073",
+    "medicament_b": "MED077",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0366",
+    "medicament_a": "MED017",
+    "medicament_b": "MED087",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0367",
+    "medicament_a": "MED039",
+    "medicament_b": "MED049",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0368",
+    "medicament_a": "MED082",
+    "medicament_b": "MED104",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0369",
+    "medicament_a": "MED007",
+    "medicament_b": "MED128",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0370",
+    "medicament_a": "MED100",
+    "medicament_b": "MED104",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC005",
+      "titre": "Source fictive 5",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0371",
+    "medicament_a": "MED049",
+    "medicament_b": "MED147",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0372",
+    "medicament_a": "MED122",
+    "medicament_b": "MED137",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC046",
+      "titre": "Source fictive 46",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0373",
+    "medicament_a": "MED044",
+    "medicament_b": "MED077",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0374",
+    "medicament_a": "MED025",
+    "medicament_b": "MED076",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0375",
+    "medicament_a": "MED067",
+    "medicament_b": "MED144",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0376",
+    "medicament_a": "MED023",
+    "medicament_b": "MED057",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0377",
+    "medicament_a": "MED079",
+    "medicament_b": "MED108",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0378",
+    "medicament_a": "MED076",
+    "medicament_b": "MED150",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC016",
+      "titre": "Source fictive 16",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0379",
+    "medicament_a": "MED014",
+    "medicament_b": "MED150",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0380",
+    "medicament_a": "MED050",
+    "medicament_b": "MED121",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC016",
+      "titre": "Source fictive 16",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0381",
+    "medicament_a": "MED098",
+    "medicament_b": "MED136",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0382",
+    "medicament_a": "MED036",
+    "medicament_b": "MED039",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0383",
+    "medicament_a": "MED118",
+    "medicament_b": "MED146",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0384",
+    "medicament_a": "MED021",
+    "medicament_b": "MED047",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0385",
+    "medicament_a": "MED046",
+    "medicament_b": "MED081",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC008",
+      "titre": "Source fictive 8",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0386",
+    "medicament_a": "MED071",
+    "medicament_b": "MED116",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0387",
+    "medicament_a": "MED041",
+    "medicament_b": "MED126",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0388",
+    "medicament_a": "MED110",
+    "medicament_b": "MED112",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC055",
+      "titre": "Source fictive 55",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0389",
+    "medicament_a": "MED002",
+    "medicament_b": "MED099",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0390",
+    "medicament_a": "MED004",
+    "medicament_b": "MED096",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0391",
+    "medicament_a": "MED002",
+    "medicament_b": "MED005",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0392",
+    "medicament_a": "MED080",
+    "medicament_b": "MED089",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0393",
+    "medicament_a": "MED079",
+    "medicament_b": "MED129",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0394",
+    "medicament_a": "MED075",
+    "medicament_b": "MED077",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC067",
+      "titre": "Source fictive 67",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0395",
+    "medicament_a": "MED087",
+    "medicament_b": "MED135",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0396",
+    "medicament_a": "MED092",
+    "medicament_b": "MED126",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0397",
+    "medicament_a": "MED005",
+    "medicament_b": "MED059",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0398",
+    "medicament_a": "MED006",
+    "medicament_b": "MED130",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC016",
+      "titre": "Source fictive 16",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0399",
+    "medicament_a": "MED010",
+    "medicament_b": "MED097",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC033",
+      "titre": "Source fictive 33",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0400",
+    "medicament_a": "MED013",
+    "medicament_b": "MED028",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC003",
+      "titre": "Source fictive 3",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0401",
+    "medicament_a": "MED030",
+    "medicament_b": "MED107",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0402",
+    "medicament_a": "MED065",
+    "medicament_b": "MED141",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0403",
+    "medicament_a": "MED003",
+    "medicament_b": "MED078",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0404",
+    "medicament_a": "MED070",
+    "medicament_b": "MED134",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC078",
+      "titre": "Source fictive 78",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0405",
+    "medicament_a": "MED027",
+    "medicament_b": "MED131",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0406",
+    "medicament_a": "MED030",
+    "medicament_b": "MED073",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC064",
+      "titre": "Source fictive 64",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0407",
+    "medicament_a": "MED052",
+    "medicament_b": "MED068",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC026",
+      "titre": "Source fictive 26",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0408",
+    "medicament_a": "MED076",
+    "medicament_b": "MED105",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC006",
+      "titre": "Source fictive 6",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0409",
+    "medicament_a": "MED054",
+    "medicament_b": "MED128",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC062",
+      "titre": "Source fictive 62",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0410",
+    "medicament_a": "MED001",
+    "medicament_b": "MED061",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0411",
+    "medicament_a": "MED127",
+    "medicament_b": "MED147",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0412",
+    "medicament_a": "MED020",
+    "medicament_b": "MED026",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC030",
+      "titre": "Source fictive 30",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0413",
+    "medicament_a": "MED068",
+    "medicament_b": "MED076",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0414",
+    "medicament_a": "MED011",
+    "medicament_b": "MED045",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0415",
+    "medicament_a": "MED081",
+    "medicament_b": "MED110",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC015",
+      "titre": "Source fictive 15",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0416",
+    "medicament_a": "MED003",
+    "medicament_b": "MED012",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0417",
+    "medicament_a": "MED092",
+    "medicament_b": "MED113",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC035",
+      "titre": "Source fictive 35",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0418",
+    "medicament_a": "MED024",
+    "medicament_b": "MED096",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC024",
+      "titre": "Source fictive 24",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0419",
+    "medicament_a": "MED103",
+    "medicament_b": "MED117",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC050",
+      "titre": "Source fictive 50",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0420",
+    "medicament_a": "MED108",
+    "medicament_b": "MED123",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0421",
+    "medicament_a": "MED016",
+    "medicament_b": "MED034",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0422",
+    "medicament_a": "MED124",
+    "medicament_b": "MED146",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0423",
+    "medicament_a": "MED092",
+    "medicament_b": "MED098",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC004",
+      "titre": "Source fictive 4",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0424",
+    "medicament_a": "MED034",
+    "medicament_b": "MED124",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC015",
+      "titre": "Source fictive 15",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0425",
+    "medicament_a": "MED012",
+    "medicament_b": "MED113",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0426",
+    "medicament_a": "MED004",
+    "medicament_b": "MED081",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0427",
+    "medicament_a": "MED145",
+    "medicament_b": "MED148",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0428",
+    "medicament_a": "MED025",
+    "medicament_b": "MED134",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0429",
+    "medicament_a": "MED089",
+    "medicament_b": "MED099",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0430",
+    "medicament_a": "MED003",
+    "medicament_b": "MED014",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0431",
+    "medicament_a": "MED121",
+    "medicament_b": "MED127",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0432",
+    "medicament_a": "MED062",
+    "medicament_b": "MED083",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0433",
+    "medicament_a": "MED058",
+    "medicament_b": "MED130",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0434",
+    "medicament_a": "MED021",
+    "medicament_b": "MED061",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0435",
+    "medicament_a": "MED023",
+    "medicament_b": "MED115",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0436",
+    "medicament_a": "MED031",
+    "medicament_b": "MED128",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC003",
+      "titre": "Source fictive 3",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0437",
+    "medicament_a": "MED104",
+    "medicament_b": "MED106",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0438",
+    "medicament_a": "MED078",
+    "medicament_b": "MED131",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC027",
+      "titre": "Source fictive 27",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0439",
+    "medicament_a": "MED088",
+    "medicament_b": "MED117",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0440",
+    "medicament_a": "MED085",
+    "medicament_b": "MED117",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0441",
+    "medicament_a": "MED094",
+    "medicament_b": "MED122",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0442",
+    "medicament_a": "MED025",
+    "medicament_b": "MED057",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0443",
+    "medicament_a": "MED075",
+    "medicament_b": "MED141",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0444",
+    "medicament_a": "MED012",
+    "medicament_b": "MED028",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC064",
+      "titre": "Source fictive 64",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0445",
+    "medicament_a": "MED028",
+    "medicament_b": "MED105",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC079",
+      "titre": "Source fictive 79",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0446",
+    "medicament_a": "MED031",
+    "medicament_b": "MED049",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0447",
+    "medicament_a": "MED049",
+    "medicament_b": "MED087",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0448",
+    "medicament_a": "MED032",
+    "medicament_b": "MED116",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0449",
+    "medicament_a": "MED035",
+    "medicament_b": "MED128",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0450",
+    "medicament_a": "MED013",
+    "medicament_b": "MED142",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0451",
+    "medicament_a": "MED046",
+    "medicament_b": "MED131",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0452",
+    "medicament_a": "MED027",
+    "medicament_b": "MED033",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC077",
+      "titre": "Source fictive 77",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0453",
+    "medicament_a": "MED083",
+    "medicament_b": "MED130",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0454",
+    "medicament_a": "MED088",
+    "medicament_b": "MED102",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0455",
+    "medicament_a": "MED036",
+    "medicament_b": "MED106",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC066",
+      "titre": "Source fictive 66",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0456",
+    "medicament_a": "MED081",
+    "medicament_b": "MED141",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0457",
+    "medicament_a": "MED052",
+    "medicament_b": "MED056",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0458",
+    "medicament_a": "MED075",
+    "medicament_b": "MED089",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0459",
+    "medicament_a": "MED046",
+    "medicament_b": "MED129",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0460",
+    "medicament_a": "MED030",
+    "medicament_b": "MED091",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC062",
+      "titre": "Source fictive 62",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0461",
+    "medicament_a": "MED107",
+    "medicament_b": "MED147",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0462",
+    "medicament_a": "MED004",
+    "medicament_b": "MED109",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0463",
+    "medicament_a": "MED038",
+    "medicament_b": "MED098",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC008",
+      "titre": "Source fictive 8",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0464",
+    "medicament_a": "MED042",
+    "medicament_b": "MED069",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC033",
+      "titre": "Source fictive 33",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0465",
+    "medicament_a": "MED016",
+    "medicament_b": "MED076",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0466",
+    "medicament_a": "MED092",
+    "medicament_b": "MED116",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC079",
+      "titre": "Source fictive 79",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0467",
+    "medicament_a": "MED058",
+    "medicament_b": "MED144",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0468",
+    "medicament_a": "MED061",
+    "medicament_b": "MED131",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC037",
+      "titre": "Source fictive 37",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0469",
+    "medicament_a": "MED013",
+    "medicament_b": "MED098",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0470",
+    "medicament_a": "MED081",
+    "medicament_b": "MED142",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC002",
+      "titre": "Source fictive 2",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0471",
+    "medicament_a": "MED052",
+    "medicament_b": "MED065",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0472",
+    "medicament_a": "MED095",
+    "medicament_b": "MED140",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC078",
+      "titre": "Source fictive 78",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0473",
+    "medicament_a": "MED050",
+    "medicament_b": "MED076",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC023",
+      "titre": "Source fictive 23",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0474",
+    "medicament_a": "MED020",
+    "medicament_b": "MED048",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC066",
+      "titre": "Source fictive 66",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0475",
+    "medicament_a": "MED011",
+    "medicament_b": "MED097",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0476",
+    "medicament_a": "MED034",
+    "medicament_b": "MED068",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0477",
+    "medicament_a": "MED002",
+    "medicament_b": "MED085",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0478",
+    "medicament_a": "MED040",
+    "medicament_b": "MED083",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0479",
+    "medicament_a": "MED078",
+    "medicament_b": "MED126",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0480",
+    "medicament_a": "MED019",
+    "medicament_b": "MED082",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0481",
+    "medicament_a": "MED018",
+    "medicament_b": "MED134",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0482",
+    "medicament_a": "MED138",
+    "medicament_b": "MED140",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0483",
+    "medicament_a": "MED055",
+    "medicament_b": "MED057",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0484",
+    "medicament_a": "MED076",
+    "medicament_b": "MED093",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0485",
+    "medicament_a": "MED122",
+    "medicament_b": "MED144",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC002",
+      "titre": "Source fictive 2",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0486",
+    "medicament_a": "MED089",
+    "medicament_b": "MED115",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC079",
+      "titre": "Source fictive 79",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0487",
+    "medicament_a": "MED011",
+    "medicament_b": "MED063",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0488",
+    "medicament_a": "MED030",
+    "medicament_b": "MED099",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0489",
+    "medicament_a": "MED007",
+    "medicament_b": "MED073",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0490",
+    "medicament_a": "MED115",
+    "medicament_b": "MED131",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC006",
+      "titre": "Source fictive 6",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0491",
+    "medicament_a": "MED050",
+    "medicament_b": "MED083",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0492",
+    "medicament_a": "MED043",
+    "medicament_b": "MED138",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC001",
+      "titre": "Source fictive 1",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0493",
+    "medicament_a": "MED017",
+    "medicament_b": "MED054",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0494",
+    "medicament_a": "MED027",
+    "medicament_b": "MED109",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0495",
+    "medicament_a": "MED019",
+    "medicament_b": "MED112",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0496",
+    "medicament_a": "MED085",
+    "medicament_b": "MED118",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0497",
+    "medicament_a": "MED014",
+    "medicament_b": "MED046",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0498",
+    "medicament_a": "MED059",
+    "medicament_b": "MED148",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0499",
+    "medicament_a": "MED104",
+    "medicament_b": "MED116",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0500",
+    "medicament_a": "MED031",
+    "medicament_b": "MED100",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC001",
+      "titre": "Source fictive 1",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0501",
+    "medicament_a": "MED017",
+    "medicament_b": "MED150",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0502",
+    "medicament_a": "MED028",
+    "medicament_b": "MED129",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC039",
+      "titre": "Source fictive 39",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0503",
+    "medicament_a": "MED023",
+    "medicament_b": "MED073",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0504",
+    "medicament_a": "MED008",
+    "medicament_b": "MED122",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0505",
+    "medicament_a": "MED035",
+    "medicament_b": "MED101",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0506",
+    "medicament_a": "MED037",
+    "medicament_b": "MED077",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0507",
+    "medicament_a": "MED142",
+    "medicament_b": "MED143",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC016",
+      "titre": "Source fictive 16",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0508",
+    "medicament_a": "MED002",
+    "medicament_b": "MED147",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC051",
+      "titre": "Source fictive 51",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0509",
+    "medicament_a": "MED022",
+    "medicament_b": "MED141",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC027",
+      "titre": "Source fictive 27",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0510",
+    "medicament_a": "MED055",
+    "medicament_b": "MED089",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC066",
+      "titre": "Source fictive 66",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0511",
+    "medicament_a": "MED042",
+    "medicament_b": "MED048",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC079",
+      "titre": "Source fictive 79",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0512",
+    "medicament_a": "MED030",
+    "medicament_b": "MED050",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC073",
+      "titre": "Source fictive 73",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0513",
+    "medicament_a": "MED119",
+    "medicament_b": "MED141",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0514",
+    "medicament_a": "MED018",
+    "medicament_b": "MED075",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0515",
+    "medicament_a": "MED125",
+    "medicament_b": "MED149",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC046",
+      "titre": "Source fictive 46",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0516",
+    "medicament_a": "MED026",
+    "medicament_b": "MED061",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0517",
+    "medicament_a": "MED050",
+    "medicament_b": "MED082",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0518",
+    "medicament_a": "MED079",
+    "medicament_b": "MED150",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC073",
+      "titre": "Source fictive 73",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0519",
+    "medicament_a": "MED081",
+    "medicament_b": "MED094",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0520",
+    "medicament_a": "MED064",
+    "medicament_b": "MED081",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0521",
+    "medicament_a": "MED035",
+    "medicament_b": "MED093",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0522",
+    "medicament_a": "MED115",
+    "medicament_b": "MED119",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC040",
+      "titre": "Source fictive 40",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0523",
+    "medicament_a": "MED028",
+    "medicament_b": "MED142",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC078",
+      "titre": "Source fictive 78",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0524",
+    "medicament_a": "MED036",
+    "medicament_b": "MED072",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC026",
+      "titre": "Source fictive 26",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0525",
+    "medicament_a": "MED005",
+    "medicament_b": "MED020",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC004",
+      "titre": "Source fictive 4",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0526",
+    "medicament_a": "MED104",
+    "medicament_b": "MED149",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0527",
+    "medicament_a": "MED139",
+    "medicament_b": "MED140",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0528",
+    "medicament_a": "MED058",
+    "medicament_b": "MED101",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0529",
+    "medicament_a": "MED119",
+    "medicament_b": "MED129",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0530",
+    "medicament_a": "MED094",
+    "medicament_b": "MED129",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0531",
+    "medicament_a": "MED043",
+    "medicament_b": "MED132",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0532",
+    "medicament_a": "MED046",
+    "medicament_b": "MED145",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC019",
+      "titre": "Source fictive 19",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0533",
+    "medicament_a": "MED092",
+    "medicament_b": "MED124",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0534",
+    "medicament_a": "MED017",
+    "medicament_b": "MED060",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0535",
+    "medicament_a": "MED011",
+    "medicament_b": "MED053",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0536",
+    "medicament_a": "MED117",
+    "medicament_b": "MED121",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC006",
+      "titre": "Source fictive 6",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0537",
+    "medicament_a": "MED027",
+    "medicament_b": "MED083",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC067",
+      "titre": "Source fictive 67",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0538",
+    "medicament_a": "MED068",
+    "medicament_b": "MED071",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0539",
+    "medicament_a": "MED045",
+    "medicament_b": "MED097",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0540",
+    "medicament_a": "MED020",
+    "medicament_b": "MED133",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0541",
+    "medicament_a": "MED104",
+    "medicament_b": "MED133",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC045",
+      "titre": "Source fictive 45",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0542",
+    "medicament_a": "MED002",
+    "medicament_b": "MED124",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0543",
+    "medicament_a": "MED043",
+    "medicament_b": "MED059",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC066",
+      "titre": "Source fictive 66",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0544",
+    "medicament_a": "MED055",
+    "medicament_b": "MED072",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC024",
+      "titre": "Source fictive 24",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0545",
+    "medicament_a": "MED031",
+    "medicament_b": "MED093",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC030",
+      "titre": "Source fictive 30",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0546",
+    "medicament_a": "MED030",
+    "medicament_b": "MED085",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC062",
+      "titre": "Source fictive 62",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0547",
+    "medicament_a": "MED042",
+    "medicament_b": "MED054",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0548",
+    "medicament_a": "MED012",
+    "medicament_b": "MED063",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0549",
+    "medicament_a": "MED035",
+    "medicament_b": "MED042",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC066",
+      "titre": "Source fictive 66",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0550",
+    "medicament_a": "MED038",
+    "medicament_b": "MED147",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC022",
+      "titre": "Source fictive 22",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0551",
+    "medicament_a": "MED047",
+    "medicament_b": "MED133",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC077",
+      "titre": "Source fictive 77",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0552",
+    "medicament_a": "MED005",
+    "medicament_b": "MED073",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0553",
+    "medicament_a": "MED121",
+    "medicament_b": "MED124",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0554",
+    "medicament_a": "MED037",
+    "medicament_b": "MED150",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0555",
+    "medicament_a": "MED068",
+    "medicament_b": "MED131",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0556",
+    "medicament_a": "MED018",
+    "medicament_b": "MED059",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC050",
+      "titre": "Source fictive 50",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0557",
+    "medicament_a": "MED005",
+    "medicament_b": "MED028",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC067",
+      "titre": "Source fictive 67",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0558",
+    "medicament_a": "MED039",
+    "medicament_b": "MED108",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0559",
+    "medicament_a": "MED010",
+    "medicament_b": "MED122",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC065",
+      "titre": "Source fictive 65",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0560",
+    "medicament_a": "MED024",
+    "medicament_b": "MED124",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0561",
+    "medicament_a": "MED001",
+    "medicament_b": "MED139",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0562",
+    "medicament_a": "MED095",
+    "medicament_b": "MED108",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0563",
+    "medicament_a": "MED059",
+    "medicament_b": "MED124",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC045",
+      "titre": "Source fictive 45",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0564",
+    "medicament_a": "MED026",
+    "medicament_b": "MED148",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2019
+    }
+  },
+  {
+    "interaction_id": "INT0565",
+    "medicament_a": "MED060",
+    "medicament_b": "MED123",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC037",
+      "titre": "Source fictive 37",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0566",
+    "medicament_a": "MED105",
+    "medicament_b": "MED140",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC025",
+      "titre": "Source fictive 25",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0567",
+    "medicament_a": "MED002",
+    "medicament_b": "MED148",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC016",
+      "titre": "Source fictive 16",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0568",
+    "medicament_a": "MED002",
+    "medicament_b": "MED097",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC027",
+      "titre": "Source fictive 27",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0569",
+    "medicament_a": "MED028",
+    "medicament_b": "MED093",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC055",
+      "titre": "Source fictive 55",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0570",
+    "medicament_a": "MED065",
+    "medicament_b": "MED150",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0571",
+    "medicament_a": "MED094",
+    "medicament_b": "MED145",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0572",
+    "medicament_a": "MED124",
+    "medicament_b": "MED143",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0573",
+    "medicament_a": "MED065",
+    "medicament_b": "MED079",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC045",
+      "titre": "Source fictive 45",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0574",
+    "medicament_a": "MED036",
+    "medicament_b": "MED102",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC016",
+      "titre": "Source fictive 16",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0575",
+    "medicament_a": "MED059",
+    "medicament_b": "MED115",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0576",
+    "medicament_a": "MED055",
+    "medicament_b": "MED131",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0577",
+    "medicament_a": "MED014",
+    "medicament_b": "MED042",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC001",
+      "titre": "Source fictive 1",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0578",
+    "medicament_a": "MED038",
+    "medicament_b": "MED121",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0579",
+    "medicament_a": "MED017",
+    "medicament_b": "MED068",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0580",
+    "medicament_a": "MED010",
+    "medicament_b": "MED099",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC079",
+      "titre": "Source fictive 79",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0581",
+    "medicament_a": "MED074",
+    "medicament_b": "MED134",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC077",
+      "titre": "Source fictive 77",
+      "annee": 2015
+    }
+  },
+  {
+    "interaction_id": "INT0582",
+    "medicament_a": "MED045",
+    "medicament_b": "MED127",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC002",
+      "titre": "Source fictive 2",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0583",
+    "medicament_a": "MED074",
+    "medicament_b": "MED133",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC005",
+      "titre": "Source fictive 5",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0584",
+    "medicament_a": "MED131",
+    "medicament_b": "MED133",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC030",
+      "titre": "Source fictive 30",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0585",
+    "medicament_a": "MED010",
+    "medicament_b": "MED044",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0586",
+    "medicament_a": "MED001",
+    "medicament_b": "MED041",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2021
+    }
+  },
+  {
+    "interaction_id": "INT0587",
+    "medicament_a": "MED091",
+    "medicament_b": "MED102",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0588",
+    "medicament_a": "MED004",
+    "medicament_b": "MED133",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0589",
+    "medicament_a": "MED073",
+    "medicament_b": "MED141",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0590",
+    "medicament_a": "MED058",
+    "medicament_b": "MED071",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC025",
+      "titre": "Source fictive 25",
+      "annee": 2022
+    }
+  },
+  {
+    "interaction_id": "INT0591",
+    "medicament_a": "MED104",
+    "medicament_b": "MED148",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2017
+    }
+  },
+  {
+    "interaction_id": "INT0592",
+    "medicament_a": "MED105",
+    "medicament_b": "MED130",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2016
+    }
+  },
+  {
+    "interaction_id": "INT0593",
+    "medicament_a": "MED076",
+    "medicament_b": "MED129",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC015",
+      "titre": "Source fictive 15",
+      "annee": 2023
+    }
+  },
+  {
+    "interaction_id": "INT0594",
+    "medicament_a": "MED066",
+    "medicament_b": "MED138",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC033",
+      "titre": "Source fictive 33",
+      "annee": 2026
+    }
+  },
+  {
+    "interaction_id": "INT0595",
+    "medicament_a": "MED097",
+    "medicament_b": "MED114",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC062",
+      "titre": "Source fictive 62",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0596",
+    "medicament_a": "MED087",
+    "medicament_b": "MED118",
+    "gravite": "elevee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC059",
+      "titre": "Source fictive 59",
+      "annee": 2024
+    }
+  },
+  {
+    "interaction_id": "INT0597",
+    "medicament_a": "MED030",
+    "medicament_b": "MED067",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2025
+    }
+  },
+  {
+    "interaction_id": "INT0598",
+    "medicament_a": "MED057",
+    "medicament_b": "MED059",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2020
+    }
+  },
+  {
+    "interaction_id": "INT0599",
+    "medicament_a": "MED133",
+    "medicament_b": "MED138",
+    "gravite": "faible",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2018
+    }
+  },
+  {
+    "interaction_id": "INT0600",
+    "medicament_a": "MED024",
+    "medicament_b": "MED074",
+    "gravite": "moderee",
+    "description": "Interaction fictive a but pedagogique.",
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2016
+    }
+  }
+]

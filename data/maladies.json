@@ -1,0 +1,1665 @@
+[
+  {
+    "maladie_id": "MAL001",
+    "nom": "Maladie 1",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM079",
+      "SYM059",
+      "SYM058",
+      "SYM007",
+      "SYM050"
+    ],
+    "source": {
+      "source_id": "SRC052",
+      "titre": "Source fictive 52",
+      "annee": 2020
+    }
+  },
+  {
+    "maladie_id": "MAL002",
+    "nom": "Maladie 2",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM072",
+      "SYM090",
+      "SYM131"
+    ],
+    "source": {
+      "source_id": "SRC052",
+      "titre": "Source fictive 52",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL003",
+    "nom": "Maladie 3",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM030",
+      "SYM067",
+      "SYM046"
+    ],
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2019
+    }
+  },
+  {
+    "maladie_id": "MAL004",
+    "nom": "Maladie 4",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM112",
+      "SYM089",
+      "SYM081"
+    ],
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL005",
+    "nom": "Maladie 5",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM148",
+      "SYM049",
+      "SYM066",
+      "SYM012",
+      "SYM112",
+      "SYM001"
+    ],
+    "source": {
+      "source_id": "SRC067",
+      "titre": "Source fictive 67",
+      "annee": 2023
+    }
+  },
+  {
+    "maladie_id": "MAL006",
+    "nom": "Maladie 6",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM111",
+      "SYM018",
+      "SYM085",
+      "SYM081",
+      "SYM032"
+    ],
+    "source": {
+      "source_id": "SRC039",
+      "titre": "Source fictive 39",
+      "annee": 2023
+    }
+  },
+  {
+    "maladie_id": "MAL007",
+    "nom": "Maladie 7",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM084",
+      "SYM104",
+      "SYM076",
+      "SYM142",
+      "SYM033",
+      "SYM050"
+    ],
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL008",
+    "nom": "Maladie 8",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM146",
+      "SYM078",
+      "SYM104",
+      "SYM141"
+    ],
+    "source": {
+      "source_id": "SRC001",
+      "titre": "Source fictive 1",
+      "annee": 2019
+    }
+  },
+  {
+    "maladie_id": "MAL009",
+    "nom": "Maladie 9",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM111",
+      "SYM149",
+      "SYM083",
+      "SYM120"
+    ],
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2022
+    }
+  },
+  {
+    "maladie_id": "MAL010",
+    "nom": "Maladie 10",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM044",
+      "SYM022",
+      "SYM073",
+      "SYM132",
+      "SYM086",
+      "SYM024"
+    ],
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL011",
+    "nom": "Maladie 11",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM051",
+      "SYM038",
+      "SYM007",
+      "SYM012"
+    ],
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2022
+    }
+  },
+  {
+    "maladie_id": "MAL012",
+    "nom": "Maladie 12",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM107",
+      "SYM148",
+      "SYM050",
+      "SYM099",
+      "SYM127",
+      "SYM103"
+    ],
+    "source": {
+      "source_id": "SRC032",
+      "titre": "Source fictive 32",
+      "annee": 2017
+    }
+  },
+  {
+    "maladie_id": "MAL013",
+    "nom": "Maladie 13",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM109",
+      "SYM057",
+      "SYM046"
+    ],
+    "source": {
+      "source_id": "SRC067",
+      "titre": "Source fictive 67",
+      "annee": 2022
+    }
+  },
+  {
+    "maladie_id": "MAL014",
+    "nom": "Maladie 14",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM032",
+      "SYM117",
+      "SYM035",
+      "SYM119"
+    ],
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2023
+    }
+  },
+  {
+    "maladie_id": "MAL015",
+    "nom": "Maladie 15",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM130",
+      "SYM110",
+      "SYM141",
+      "SYM115",
+      "SYM041",
+      "SYM122"
+    ],
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2019
+    }
+  },
+  {
+    "maladie_id": "MAL016",
+    "nom": "Maladie 16",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM134",
+      "SYM125",
+      "SYM062",
+      "SYM071",
+      "SYM113"
+    ],
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2026
+    }
+  },
+  {
+    "maladie_id": "MAL017",
+    "nom": "Maladie 17",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM070",
+      "SYM086",
+      "SYM082",
+      "SYM139"
+    ],
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2017
+    }
+  },
+  {
+    "maladie_id": "MAL018",
+    "nom": "Maladie 18",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM099",
+      "SYM040",
+      "SYM055",
+      "SYM017"
+    ],
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2021
+    }
+  },
+  {
+    "maladie_id": "MAL019",
+    "nom": "Maladie 19",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM107",
+      "SYM016",
+      "SYM053",
+      "SYM108",
+      "SYM100",
+      "SYM150"
+    ],
+    "source": {
+      "source_id": "SRC003",
+      "titre": "Source fictive 3",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL020",
+    "nom": "Maladie 20",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM002",
+      "SYM091",
+      "SYM077",
+      "SYM100",
+      "SYM108",
+      "SYM138"
+    ],
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL021",
+    "nom": "Maladie 21",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM057",
+      "SYM070",
+      "SYM112",
+      "SYM125",
+      "SYM008",
+      "SYM100"
+    ],
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL022",
+    "nom": "Maladie 22",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM120",
+      "SYM033",
+      "SYM137",
+      "SYM007"
+    ],
+    "source": {
+      "source_id": "SRC051",
+      "titre": "Source fictive 51",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL023",
+    "nom": "Maladie 23",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM110",
+      "SYM035",
+      "SYM119"
+    ],
+    "source": {
+      "source_id": "SRC024",
+      "titre": "Source fictive 24",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL024",
+    "nom": "Maladie 24",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM084",
+      "SYM055",
+      "SYM117",
+      "SYM087",
+      "SYM098",
+      "SYM072"
+    ],
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2019
+    }
+  },
+  {
+    "maladie_id": "MAL025",
+    "nom": "Maladie 25",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM005",
+      "SYM139",
+      "SYM014",
+      "SYM090",
+      "SYM058",
+      "SYM018"
+    ],
+    "source": {
+      "source_id": "SRC006",
+      "titre": "Source fictive 6",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL026",
+    "nom": "Maladie 26",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM006",
+      "SYM040",
+      "SYM062",
+      "SYM033"
+    ],
+    "source": {
+      "source_id": "SRC061",
+      "titre": "Source fictive 61",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL027",
+    "nom": "Maladie 27",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM120",
+      "SYM066",
+      "SYM095",
+      "SYM043"
+    ],
+    "source": {
+      "source_id": "SRC078",
+      "titre": "Source fictive 78",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL028",
+    "nom": "Maladie 28",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM080",
+      "SYM028",
+      "SYM149",
+      "SYM007"
+    ],
+    "source": {
+      "source_id": "SRC040",
+      "titre": "Source fictive 40",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL029",
+    "nom": "Maladie 29",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM051",
+      "SYM020",
+      "SYM063",
+      "SYM027",
+      "SYM078",
+      "SYM031"
+    ],
+    "source": {
+      "source_id": "SRC073",
+      "titre": "Source fictive 73",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL030",
+    "nom": "Maladie 30",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM095",
+      "SYM018",
+      "SYM130",
+      "SYM088",
+      "SYM004",
+      "SYM108"
+    ],
+    "source": {
+      "source_id": "SRC063",
+      "titre": "Source fictive 63",
+      "annee": 2016
+    }
+  },
+  {
+    "maladie_id": "MAL031",
+    "nom": "Maladie 31",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM118",
+      "SYM040",
+      "SYM112",
+      "SYM046",
+      "SYM134"
+    ],
+    "source": {
+      "source_id": "SRC035",
+      "titre": "Source fictive 35",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL032",
+    "nom": "Maladie 32",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM112",
+      "SYM069",
+      "SYM083",
+      "SYM063",
+      "SYM023",
+      "SYM072"
+    ],
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2018
+    }
+  },
+  {
+    "maladie_id": "MAL033",
+    "nom": "Maladie 33",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM087",
+      "SYM008",
+      "SYM127",
+      "SYM084",
+      "SYM047",
+      "SYM125"
+    ],
+    "source": {
+      "source_id": "SRC028",
+      "titre": "Source fictive 28",
+      "annee": 2020
+    }
+  },
+  {
+    "maladie_id": "MAL034",
+    "nom": "Maladie 34",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM072",
+      "SYM071",
+      "SYM143",
+      "SYM003",
+      "SYM133"
+    ],
+    "source": {
+      "source_id": "SRC025",
+      "titre": "Source fictive 25",
+      "annee": 2016
+    }
+  },
+  {
+    "maladie_id": "MAL035",
+    "nom": "Maladie 35",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM126",
+      "SYM143",
+      "SYM062",
+      "SYM122",
+      "SYM115",
+      "SYM005"
+    ],
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2019
+    }
+  },
+  {
+    "maladie_id": "MAL036",
+    "nom": "Maladie 36",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM063",
+      "SYM079",
+      "SYM149",
+      "SYM095",
+      "SYM122",
+      "SYM142"
+    ],
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2020
+    }
+  },
+  {
+    "maladie_id": "MAL037",
+    "nom": "Maladie 37",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM091",
+      "SYM117",
+      "SYM070",
+      "SYM079",
+      "SYM065"
+    ],
+    "source": {
+      "source_id": "SRC030",
+      "titre": "Source fictive 30",
+      "annee": 2016
+    }
+  },
+  {
+    "maladie_id": "MAL038",
+    "nom": "Maladie 38",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM031",
+      "SYM138",
+      "SYM048",
+      "SYM050",
+      "SYM056"
+    ],
+    "source": {
+      "source_id": "SRC062",
+      "titre": "Source fictive 62",
+      "annee": 2019
+    }
+  },
+  {
+    "maladie_id": "MAL039",
+    "nom": "Maladie 39",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM050",
+      "SYM076",
+      "SYM059"
+    ],
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2017
+    }
+  },
+  {
+    "maladie_id": "MAL040",
+    "nom": "Maladie 40",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM137",
+      "SYM033",
+      "SYM071"
+    ],
+    "source": {
+      "source_id": "SRC006",
+      "titre": "Source fictive 6",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL041",
+    "nom": "Maladie 41",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM126",
+      "SYM027",
+      "SYM004",
+      "SYM147"
+    ],
+    "source": {
+      "source_id": "SRC037",
+      "titre": "Source fictive 37",
+      "annee": 2022
+    }
+  },
+  {
+    "maladie_id": "MAL042",
+    "nom": "Maladie 42",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM088",
+      "SYM048",
+      "SYM014",
+      "SYM065",
+      "SYM123",
+      "SYM030"
+    ],
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2021
+    }
+  },
+  {
+    "maladie_id": "MAL043",
+    "nom": "Maladie 43",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM148",
+      "SYM014",
+      "SYM039"
+    ],
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL044",
+    "nom": "Maladie 44",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM064",
+      "SYM031",
+      "SYM143"
+    ],
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL045",
+    "nom": "Maladie 45",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM116",
+      "SYM114",
+      "SYM077",
+      "SYM110",
+      "SYM079",
+      "SYM146"
+    ],
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL046",
+    "nom": "Maladie 46",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM055",
+      "SYM068",
+      "SYM021",
+      "SYM041"
+    ],
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2017
+    }
+  },
+  {
+    "maladie_id": "MAL047",
+    "nom": "Maladie 47",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM001",
+      "SYM105",
+      "SYM116",
+      "SYM121"
+    ],
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL048",
+    "nom": "Maladie 48",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM073",
+      "SYM117",
+      "SYM019",
+      "SYM060",
+      "SYM068"
+    ],
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL049",
+    "nom": "Maladie 49",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM030",
+      "SYM140",
+      "SYM058",
+      "SYM039",
+      "SYM069",
+      "SYM037"
+    ],
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL050",
+    "nom": "Maladie 50",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM146",
+      "SYM074",
+      "SYM113",
+      "SYM032",
+      "SYM120"
+    ],
+    "source": {
+      "source_id": "SRC039",
+      "titre": "Source fictive 39",
+      "annee": 2026
+    }
+  },
+  {
+    "maladie_id": "MAL051",
+    "nom": "Maladie 51",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM129",
+      "SYM139",
+      "SYM127",
+      "SYM113",
+      "SYM021"
+    ],
+    "source": {
+      "source_id": "SRC077",
+      "titre": "Source fictive 77",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL052",
+    "nom": "Maladie 52",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM065",
+      "SYM007",
+      "SYM024",
+      "SYM059",
+      "SYM148"
+    ],
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL053",
+    "nom": "Maladie 53",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM045",
+      "SYM121",
+      "SYM133"
+    ],
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2019
+    }
+  },
+  {
+    "maladie_id": "MAL054",
+    "nom": "Maladie 54",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM126",
+      "SYM024",
+      "SYM121",
+      "SYM090",
+      "SYM105",
+      "SYM086"
+    ],
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL055",
+    "nom": "Maladie 55",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM085",
+      "SYM106",
+      "SYM127",
+      "SYM074"
+    ],
+    "source": {
+      "source_id": "SRC052",
+      "titre": "Source fictive 52",
+      "annee": 2023
+    }
+  },
+  {
+    "maladie_id": "MAL056",
+    "nom": "Maladie 56",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM023",
+      "SYM081",
+      "SYM065",
+      "SYM083",
+      "SYM030",
+      "SYM104"
+    ],
+    "source": {
+      "source_id": "SRC066",
+      "titre": "Source fictive 66",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL057",
+    "nom": "Maladie 57",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM014",
+      "SYM049",
+      "SYM133",
+      "SYM093",
+      "SYM128",
+      "SYM114"
+    ],
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2018
+    }
+  },
+  {
+    "maladie_id": "MAL058",
+    "nom": "Maladie 58",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM074",
+      "SYM113",
+      "SYM125",
+      "SYM032"
+    ],
+    "source": {
+      "source_id": "SRC004",
+      "titre": "Source fictive 4",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL059",
+    "nom": "Maladie 59",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM080",
+      "SYM142",
+      "SYM004",
+      "SYM105"
+    ],
+    "source": {
+      "source_id": "SRC012",
+      "titre": "Source fictive 12",
+      "annee": 2018
+    }
+  },
+  {
+    "maladie_id": "MAL060",
+    "nom": "Maladie 60",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM031",
+      "SYM040",
+      "SYM128",
+      "SYM075",
+      "SYM131",
+      "SYM070"
+    ],
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2022
+    }
+  },
+  {
+    "maladie_id": "MAL061",
+    "nom": "Maladie 61",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM117",
+      "SYM142",
+      "SYM038",
+      "SYM099"
+    ],
+    "source": {
+      "source_id": "SRC025",
+      "titre": "Source fictive 25",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL062",
+    "nom": "Maladie 62",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM071",
+      "SYM107",
+      "SYM088"
+    ],
+    "source": {
+      "source_id": "SRC065",
+      "titre": "Source fictive 65",
+      "annee": 2019
+    }
+  },
+  {
+    "maladie_id": "MAL063",
+    "nom": "Maladie 63",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM077",
+      "SYM149",
+      "SYM126",
+      "SYM039",
+      "SYM115"
+    ],
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2022
+    }
+  },
+  {
+    "maladie_id": "MAL064",
+    "nom": "Maladie 64",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM142",
+      "SYM140",
+      "SYM097",
+      "SYM117",
+      "SYM083"
+    ],
+    "source": {
+      "source_id": "SRC025",
+      "titre": "Source fictive 25",
+      "annee": 2026
+    }
+  },
+  {
+    "maladie_id": "MAL065",
+    "nom": "Maladie 65",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM060",
+      "SYM106",
+      "SYM012",
+      "SYM082",
+      "SYM122",
+      "SYM098"
+    ],
+    "source": {
+      "source_id": "SRC050",
+      "titre": "Source fictive 50",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL066",
+    "nom": "Maladie 66",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM010",
+      "SYM033",
+      "SYM129",
+      "SYM085",
+      "SYM026",
+      "SYM113"
+    ],
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2023
+    }
+  },
+  {
+    "maladie_id": "MAL067",
+    "nom": "Maladie 67",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM037",
+      "SYM105",
+      "SYM040"
+    ],
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2022
+    }
+  },
+  {
+    "maladie_id": "MAL068",
+    "nom": "Maladie 68",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM102",
+      "SYM021",
+      "SYM085",
+      "SYM137",
+      "SYM098"
+    ],
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL069",
+    "nom": "Maladie 69",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM018",
+      "SYM061",
+      "SYM074"
+    ],
+    "source": {
+      "source_id": "SRC030",
+      "titre": "Source fictive 30",
+      "annee": 2026
+    }
+  },
+  {
+    "maladie_id": "MAL070",
+    "nom": "Maladie 70",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM026",
+      "SYM114",
+      "SYM043",
+      "SYM077",
+      "SYM008",
+      "SYM012"
+    ],
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL071",
+    "nom": "Maladie 71",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM096",
+      "SYM111",
+      "SYM038",
+      "SYM063",
+      "SYM136"
+    ],
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL072",
+    "nom": "Maladie 72",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM045",
+      "SYM021",
+      "SYM098",
+      "SYM062"
+    ],
+    "source": {
+      "source_id": "SRC064",
+      "titre": "Source fictive 64",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL073",
+    "nom": "Maladie 73",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM119",
+      "SYM066",
+      "SYM118",
+      "SYM003"
+    ],
+    "source": {
+      "source_id": "SRC060",
+      "titre": "Source fictive 60",
+      "annee": 2019
+    }
+  },
+  {
+    "maladie_id": "MAL074",
+    "nom": "Maladie 74",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM114",
+      "SYM089",
+      "SYM077"
+    ],
+    "source": {
+      "source_id": "SRC055",
+      "titre": "Source fictive 55",
+      "annee": 2026
+    }
+  },
+  {
+    "maladie_id": "MAL075",
+    "nom": "Maladie 75",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM078",
+      "SYM051",
+      "SYM099",
+      "SYM124",
+      "SYM028",
+      "SYM061"
+    ],
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL076",
+    "nom": "Maladie 76",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM076",
+      "SYM006",
+      "SYM102",
+      "SYM071",
+      "SYM003"
+    ],
+    "source": {
+      "source_id": "SRC073",
+      "titre": "Source fictive 73",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL077",
+    "nom": "Maladie 77",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM074",
+      "SYM059",
+      "SYM091",
+      "SYM057",
+      "SYM049",
+      "SYM065"
+    ],
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL078",
+    "nom": "Maladie 78",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM080",
+      "SYM113",
+      "SYM009"
+    ],
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2020
+    }
+  },
+  {
+    "maladie_id": "MAL079",
+    "nom": "Maladie 79",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM076",
+      "SYM084",
+      "SYM107"
+    ],
+    "source": {
+      "source_id": "SRC023",
+      "titre": "Source fictive 23",
+      "annee": 2018
+    }
+  },
+  {
+    "maladie_id": "MAL080",
+    "nom": "Maladie 80",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM136",
+      "SYM129",
+      "SYM070",
+      "SYM043",
+      "SYM066"
+    ],
+    "source": {
+      "source_id": "SRC062",
+      "titre": "Source fictive 62",
+      "annee": 2019
+    }
+  },
+  {
+    "maladie_id": "MAL081",
+    "nom": "Maladie 81",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM120",
+      "SYM020",
+      "SYM037"
+    ],
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL082",
+    "nom": "Maladie 82",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM024",
+      "SYM102",
+      "SYM004",
+      "SYM068",
+      "SYM138"
+    ],
+    "source": {
+      "source_id": "SRC016",
+      "titre": "Source fictive 16",
+      "annee": 2022
+    }
+  },
+  {
+    "maladie_id": "MAL083",
+    "nom": "Maladie 83",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM150",
+      "SYM098",
+      "SYM096",
+      "SYM028",
+      "SYM060"
+    ],
+    "source": {
+      "source_id": "SRC061",
+      "titre": "Source fictive 61",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL084",
+    "nom": "Maladie 84",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM017",
+      "SYM119",
+      "SYM078",
+      "SYM105"
+    ],
+    "source": {
+      "source_id": "SRC015",
+      "titre": "Source fictive 15",
+      "annee": 2017
+    }
+  },
+  {
+    "maladie_id": "MAL085",
+    "nom": "Maladie 85",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM078",
+      "SYM127",
+      "SYM030"
+    ],
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2018
+    }
+  },
+  {
+    "maladie_id": "MAL086",
+    "nom": "Maladie 86",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM117",
+      "SYM095",
+      "SYM139",
+      "SYM108",
+      "SYM040",
+      "SYM107"
+    ],
+    "source": {
+      "source_id": "SRC013",
+      "titre": "Source fictive 13",
+      "annee": 2022
+    }
+  },
+  {
+    "maladie_id": "MAL087",
+    "nom": "Maladie 87",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM009",
+      "SYM095",
+      "SYM056",
+      "SYM114",
+      "SYM061"
+    ],
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2016
+    }
+  },
+  {
+    "maladie_id": "MAL088",
+    "nom": "Maladie 88",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM016",
+      "SYM102",
+      "SYM071",
+      "SYM049",
+      "SYM032"
+    ],
+    "source": {
+      "source_id": "SRC059",
+      "titre": "Source fictive 59",
+      "annee": 2016
+    }
+  },
+  {
+    "maladie_id": "MAL089",
+    "nom": "Maladie 89",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM013",
+      "SYM086",
+      "SYM063"
+    ],
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL090",
+    "nom": "Maladie 90",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM142",
+      "SYM054",
+      "SYM056"
+    ],
+    "source": {
+      "source_id": "SRC030",
+      "titre": "Source fictive 30",
+      "annee": 2020
+    }
+  },
+  {
+    "maladie_id": "MAL091",
+    "nom": "Maladie 91",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM071",
+      "SYM038",
+      "SYM034"
+    ],
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2019
+    }
+  },
+  {
+    "maladie_id": "MAL092",
+    "nom": "Maladie 92",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM007",
+      "SYM034",
+      "SYM004"
+    ],
+    "source": {
+      "source_id": "SRC046",
+      "titre": "Source fictive 46",
+      "annee": 2018
+    }
+  },
+  {
+    "maladie_id": "MAL093",
+    "nom": "Maladie 93",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM045",
+      "SYM068",
+      "SYM014"
+    ],
+    "source": {
+      "source_id": "SRC017",
+      "titre": "Source fictive 17",
+      "annee": 2026
+    }
+  },
+  {
+    "maladie_id": "MAL094",
+    "nom": "Maladie 94",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM017",
+      "SYM122",
+      "SYM115"
+    ],
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2023
+    }
+  },
+  {
+    "maladie_id": "MAL095",
+    "nom": "Maladie 95",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM129",
+      "SYM057",
+      "SYM012",
+      "SYM134",
+      "SYM078",
+      "SYM118"
+    ],
+    "source": {
+      "source_id": "SRC004",
+      "titre": "Source fictive 4",
+      "annee": 2015
+    }
+  },
+  {
+    "maladie_id": "MAL096",
+    "nom": "Maladie 96",
+    "categorie": "metabolique",
+    "symptomes": [
+      "SYM110",
+      "SYM028",
+      "SYM126",
+      "SYM114",
+      "SYM019",
+      "SYM021"
+    ],
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2024
+    }
+  },
+  {
+    "maladie_id": "MAL097",
+    "nom": "Maladie 97",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM033",
+      "SYM071",
+      "SYM150"
+    ],
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2026
+    }
+  },
+  {
+    "maladie_id": "MAL098",
+    "nom": "Maladie 98",
+    "categorie": "inflammatoire",
+    "symptomes": [
+      "SYM136",
+      "SYM076",
+      "SYM117",
+      "SYM130",
+      "SYM111",
+      "SYM026"
+    ],
+    "source": {
+      "source_id": "SRC015",
+      "titre": "Source fictive 15",
+      "annee": 2025
+    }
+  },
+  {
+    "maladie_id": "MAL099",
+    "nom": "Maladie 99",
+    "categorie": "chronique",
+    "symptomes": [
+      "SYM116",
+      "SYM059",
+      "SYM106",
+      "SYM087",
+      "SYM117",
+      "SYM103"
+    ],
+    "source": {
+      "source_id": "SRC054",
+      "titre": "Source fictive 54",
+      "annee": 2026
+    }
+  },
+  {
+    "maladie_id": "MAL100",
+    "nom": "Maladie 100",
+    "categorie": "infectieuse",
+    "symptomes": [
+      "SYM110",
+      "SYM081",
+      "SYM066",
+      "SYM096",
+      "SYM040"
+    ],
+    "source": {
+      "source_id": "SRC061",
+      "titre": "Source fictive 61",
+      "annee": 2016
+    }
+  }
+]

@@ -1,0 +1,2173 @@
+[
+  {
+    "medicament_id": "MED001",
+    "nom": "Medicament 1",
+    "classe": "CLS03",
+    "traite": [
+      "MAL012"
+    ],
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED002",
+    "nom": "Medicament 2",
+    "classe": "CLS12",
+    "traite": [
+      "MAL072",
+      "MAL008"
+    ],
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2023
+    }
+  },
+  {
+    "medicament_id": "MED003",
+    "nom": "Medicament 3",
+    "classe": "CLS18",
+    "traite": [
+      "MAL086",
+      "MAL016",
+      "MAL053"
+    ],
+    "source": {
+      "source_id": "SRC046",
+      "titre": "Source fictive 46",
+      "annee": 2025
+    }
+  },
+  {
+    "medicament_id": "MED004",
+    "nom": "Medicament 4",
+    "classe": "CLS14",
+    "traite": [
+      "MAL037"
+    ],
+    "source": {
+      "source_id": "SRC077",
+      "titre": "Source fictive 77",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED005",
+    "nom": "Medicament 5",
+    "classe": "CLS12",
+    "traite": [
+      "MAL074"
+    ],
+    "source": {
+      "source_id": "SRC065",
+      "titre": "Source fictive 65",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED006",
+    "nom": "Medicament 6",
+    "classe": "CLS05",
+    "traite": [
+      "MAL029",
+      "MAL014",
+      "MAL045",
+      "MAL072"
+    ],
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED007",
+    "nom": "Medicament 7",
+    "classe": "CLS09",
+    "traite": [
+      "MAL055",
+      "MAL072"
+    ],
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2024
+    }
+  },
+  {
+    "medicament_id": "MED008",
+    "nom": "Medicament 8",
+    "classe": "CLS18",
+    "traite": [
+      "MAL078"
+    ],
+    "source": {
+      "source_id": "SRC035",
+      "titre": "Source fictive 35",
+      "annee": 2015
+    }
+  },
+  {
+    "medicament_id": "MED009",
+    "nom": "Medicament 9",
+    "classe": "CLS06",
+    "traite": [
+      "MAL090",
+      "MAL098",
+      "MAL040"
+    ],
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED010",
+    "nom": "Medicament 10",
+    "classe": "CLS01",
+    "traite": [
+      "MAL019",
+      "MAL073"
+    ],
+    "source": {
+      "source_id": "SRC052",
+      "titre": "Source fictive 52",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED011",
+    "nom": "Medicament 11",
+    "classe": "CLS05",
+    "traite": [
+      "MAL012"
+    ],
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED012",
+    "nom": "Medicament 12",
+    "classe": "CLS13",
+    "traite": [
+      "MAL059",
+      "MAL044",
+      "MAL021",
+      "MAL048"
+    ],
+    "source": {
+      "source_id": "SRC040",
+      "titre": "Source fictive 40",
+      "annee": 2026
+    }
+  },
+  {
+    "medicament_id": "MED013",
+    "nom": "Medicament 13",
+    "classe": "CLS11",
+    "traite": [
+      "MAL007"
+    ],
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2017
+    }
+  },
+  {
+    "medicament_id": "MED014",
+    "nom": "Medicament 14",
+    "classe": "CLS20",
+    "traite": [
+      "MAL087"
+    ],
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED015",
+    "nom": "Medicament 15",
+    "classe": "CLS15",
+    "traite": [
+      "MAL063",
+      "MAL078",
+      "MAL057",
+      "MAL054"
+    ],
+    "source": {
+      "source_id": "SRC035",
+      "titre": "Source fictive 35",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED016",
+    "nom": "Medicament 16",
+    "classe": "CLS17",
+    "traite": [
+      "MAL045"
+    ],
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED017",
+    "nom": "Medicament 17",
+    "classe": "CLS10",
+    "traite": [
+      "MAL068",
+      "MAL086",
+      "MAL040",
+      "MAL006"
+    ],
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED018",
+    "nom": "Medicament 18",
+    "classe": "CLS20",
+    "traite": [
+      "MAL001"
+    ],
+    "source": {
+      "source_id": "SRC027",
+      "titre": "Source fictive 27",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED019",
+    "nom": "Medicament 19",
+    "classe": "CLS07",
+    "traite": [
+      "MAL098",
+      "MAL033"
+    ],
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED020",
+    "nom": "Medicament 20",
+    "classe": "CLS04",
+    "traite": [
+      "MAL064"
+    ],
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2017
+    }
+  },
+  {
+    "medicament_id": "MED021",
+    "nom": "Medicament 21",
+    "classe": "CLS05",
+    "traite": [
+      "MAL069",
+      "MAL091",
+      "MAL030",
+      "MAL065"
+    ],
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2025
+    }
+  },
+  {
+    "medicament_id": "MED022",
+    "nom": "Medicament 22",
+    "classe": "CLS12",
+    "traite": [
+      "MAL051"
+    ],
+    "source": {
+      "source_id": "SRC006",
+      "titre": "Source fictive 6",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED023",
+    "nom": "Medicament 23",
+    "classe": "CLS01",
+    "traite": [
+      "MAL010",
+      "MAL041",
+      "MAL074",
+      "MAL055"
+    ],
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED024",
+    "nom": "Medicament 24",
+    "classe": "CLS14",
+    "traite": [
+      "MAL015",
+      "MAL052",
+      "MAL003"
+    ],
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2017
+    }
+  },
+  {
+    "medicament_id": "MED025",
+    "nom": "Medicament 25",
+    "classe": "CLS20",
+    "traite": [
+      "MAL089",
+      "MAL047",
+      "MAL012",
+      "MAL056"
+    ],
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED026",
+    "nom": "Medicament 26",
+    "classe": "CLS14",
+    "traite": [
+      "MAL068",
+      "MAL011",
+      "MAL051",
+      "MAL040"
+    ],
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED027",
+    "nom": "Medicament 27",
+    "classe": "CLS11",
+    "traite": [
+      "MAL010",
+      "MAL066"
+    ],
+    "source": {
+      "source_id": "SRC015",
+      "titre": "Source fictive 15",
+      "annee": 2023
+    }
+  },
+  {
+    "medicament_id": "MED028",
+    "nom": "Medicament 28",
+    "classe": "CLS17",
+    "traite": [
+      "MAL100",
+      "MAL045"
+    ],
+    "source": {
+      "source_id": "SRC045",
+      "titre": "Source fictive 45",
+      "annee": 2026
+    }
+  },
+  {
+    "medicament_id": "MED029",
+    "nom": "Medicament 29",
+    "classe": "CLS05",
+    "traite": [
+      "MAL014",
+      "MAL019"
+    ],
+    "source": {
+      "source_id": "SRC033",
+      "titre": "Source fictive 33",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED030",
+    "nom": "Medicament 30",
+    "classe": "CLS06",
+    "traite": [
+      "MAL098",
+      "MAL084"
+    ],
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2017
+    }
+  },
+  {
+    "medicament_id": "MED031",
+    "nom": "Medicament 31",
+    "classe": "CLS16",
+    "traite": [
+      "MAL097",
+      "MAL073",
+      "MAL098",
+      "MAL075"
+    ],
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2025
+    }
+  },
+  {
+    "medicament_id": "MED032",
+    "nom": "Medicament 32",
+    "classe": "CLS19",
+    "traite": [
+      "MAL081",
+      "MAL041",
+      "MAL020"
+    ],
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED033",
+    "nom": "Medicament 33",
+    "classe": "CLS16",
+    "traite": [
+      "MAL081",
+      "MAL039",
+      "MAL036",
+      "MAL076"
+    ],
+    "source": {
+      "source_id": "SRC008",
+      "titre": "Source fictive 8",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED034",
+    "nom": "Medicament 34",
+    "classe": "CLS17",
+    "traite": [
+      "MAL040"
+    ],
+    "source": {
+      "source_id": "SRC060",
+      "titre": "Source fictive 60",
+      "annee": 2022
+    }
+  },
+  {
+    "medicament_id": "MED035",
+    "nom": "Medicament 35",
+    "classe": "CLS02",
+    "traite": [
+      "MAL048"
+    ],
+    "source": {
+      "source_id": "SRC037",
+      "titre": "Source fictive 37",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED036",
+    "nom": "Medicament 36",
+    "classe": "CLS03",
+    "traite": [
+      "MAL060",
+      "MAL075",
+      "MAL071",
+      "MAL095"
+    ],
+    "source": {
+      "source_id": "SRC006",
+      "titre": "Source fictive 6",
+      "annee": 2022
+    }
+  },
+  {
+    "medicament_id": "MED037",
+    "nom": "Medicament 37",
+    "classe": "CLS19",
+    "traite": [
+      "MAL042",
+      "MAL078"
+    ],
+    "source": {
+      "source_id": "SRC061",
+      "titre": "Source fictive 61",
+      "annee": 2023
+    }
+  },
+  {
+    "medicament_id": "MED038",
+    "nom": "Medicament 38",
+    "classe": "CLS05",
+    "traite": [
+      "MAL058"
+    ],
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED039",
+    "nom": "Medicament 39",
+    "classe": "CLS03",
+    "traite": [
+      "MAL006",
+      "MAL032"
+    ],
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2022
+    }
+  },
+  {
+    "medicament_id": "MED040",
+    "nom": "Medicament 40",
+    "classe": "CLS17",
+    "traite": [
+      "MAL047",
+      "MAL048"
+    ],
+    "source": {
+      "source_id": "SRC037",
+      "titre": "Source fictive 37",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED041",
+    "nom": "Medicament 41",
+    "classe": "CLS14",
+    "traite": [
+      "MAL087",
+      "MAL077",
+      "MAL007"
+    ],
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED042",
+    "nom": "Medicament 42",
+    "classe": "CLS11",
+    "traite": [
+      "MAL072"
+    ],
+    "source": {
+      "source_id": "SRC050",
+      "titre": "Source fictive 50",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED043",
+    "nom": "Medicament 43",
+    "classe": "CLS09",
+    "traite": [
+      "MAL043",
+      "MAL011"
+    ],
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2025
+    }
+  },
+  {
+    "medicament_id": "MED044",
+    "nom": "Medicament 44",
+    "classe": "CLS05",
+    "traite": [
+      "MAL040",
+      "MAL084",
+      "MAL090"
+    ],
+    "source": {
+      "source_id": "SRC051",
+      "titre": "Source fictive 51",
+      "annee": 2017
+    }
+  },
+  {
+    "medicament_id": "MED045",
+    "nom": "Medicament 45",
+    "classe": "CLS20",
+    "traite": [
+      "MAL040"
+    ],
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED046",
+    "nom": "Medicament 46",
+    "classe": "CLS11",
+    "traite": [
+      "MAL086",
+      "MAL090"
+    ],
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED047",
+    "nom": "Medicament 47",
+    "classe": "CLS14",
+    "traite": [
+      "MAL003",
+      "MAL047",
+      "MAL040"
+    ],
+    "source": {
+      "source_id": "SRC024",
+      "titre": "Source fictive 24",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED048",
+    "nom": "Medicament 48",
+    "classe": "CLS11",
+    "traite": [
+      "MAL025",
+      "MAL029",
+      "MAL018",
+      "MAL020"
+    ],
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED049",
+    "nom": "Medicament 49",
+    "classe": "CLS04",
+    "traite": [
+      "MAL085"
+    ],
+    "source": {
+      "source_id": "SRC044",
+      "titre": "Source fictive 44",
+      "annee": 2024
+    }
+  },
+  {
+    "medicament_id": "MED050",
+    "nom": "Medicament 50",
+    "classe": "CLS05",
+    "traite": [
+      "MAL020",
+      "MAL021",
+      "MAL024",
+      "MAL089"
+    ],
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2017
+    }
+  },
+  {
+    "medicament_id": "MED051",
+    "nom": "Medicament 51",
+    "classe": "CLS15",
+    "traite": [
+      "MAL053"
+    ],
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2025
+    }
+  },
+  {
+    "medicament_id": "MED052",
+    "nom": "Medicament 52",
+    "classe": "CLS08",
+    "traite": [
+      "MAL079",
+      "MAL037",
+      "MAL097",
+      "MAL096"
+    ],
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED053",
+    "nom": "Medicament 53",
+    "classe": "CLS18",
+    "traite": [
+      "MAL040",
+      "MAL061"
+    ],
+    "source": {
+      "source_id": "SRC025",
+      "titre": "Source fictive 25",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED054",
+    "nom": "Medicament 54",
+    "classe": "CLS19",
+    "traite": [
+      "MAL060",
+      "MAL099",
+      "MAL037",
+      "MAL100"
+    ],
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2023
+    }
+  },
+  {
+    "medicament_id": "MED055",
+    "nom": "Medicament 55",
+    "classe": "CLS17",
+    "traite": [
+      "MAL021",
+      "MAL026",
+      "MAL078",
+      "MAL018"
+    ],
+    "source": {
+      "source_id": "SRC033",
+      "titre": "Source fictive 33",
+      "annee": 2015
+    }
+  },
+  {
+    "medicament_id": "MED056",
+    "nom": "Medicament 56",
+    "classe": "CLS16",
+    "traite": [
+      "MAL071",
+      "MAL014",
+      "MAL092"
+    ],
+    "source": {
+      "source_id": "SRC067",
+      "titre": "Source fictive 67",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED057",
+    "nom": "Medicament 57",
+    "classe": "CLS10",
+    "traite": [
+      "MAL098"
+    ],
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED058",
+    "nom": "Medicament 58",
+    "classe": "CLS15",
+    "traite": [
+      "MAL056",
+      "MAL012"
+    ],
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2022
+    }
+  },
+  {
+    "medicament_id": "MED059",
+    "nom": "Medicament 59",
+    "classe": "CLS12",
+    "traite": [
+      "MAL054"
+    ],
+    "source": {
+      "source_id": "SRC007",
+      "titre": "Source fictive 7",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED060",
+    "nom": "Medicament 60",
+    "classe": "CLS17",
+    "traite": [
+      "MAL031",
+      "MAL050",
+      "MAL011"
+    ],
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED061",
+    "nom": "Medicament 61",
+    "classe": "CLS01",
+    "traite": [
+      "MAL013",
+      "MAL092",
+      "MAL084"
+    ],
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2017
+    }
+  },
+  {
+    "medicament_id": "MED062",
+    "nom": "Medicament 62",
+    "classe": "CLS05",
+    "traite": [
+      "MAL037"
+    ],
+    "source": {
+      "source_id": "SRC061",
+      "titre": "Source fictive 61",
+      "annee": 2026
+    }
+  },
+  {
+    "medicament_id": "MED063",
+    "nom": "Medicament 63",
+    "classe": "CLS05",
+    "traite": [
+      "MAL058",
+      "MAL079",
+      "MAL001",
+      "MAL011"
+    ],
+    "source": {
+      "source_id": "SRC003",
+      "titre": "Source fictive 3",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED064",
+    "nom": "Medicament 64",
+    "classe": "CLS07",
+    "traite": [
+      "MAL071",
+      "MAL094"
+    ],
+    "source": {
+      "source_id": "SRC078",
+      "titre": "Source fictive 78",
+      "annee": 2023
+    }
+  },
+  {
+    "medicament_id": "MED065",
+    "nom": "Medicament 65",
+    "classe": "CLS14",
+    "traite": [
+      "MAL100"
+    ],
+    "source": {
+      "source_id": "SRC037",
+      "titre": "Source fictive 37",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED066",
+    "nom": "Medicament 66",
+    "classe": "CLS10",
+    "traite": [
+      "MAL007"
+    ],
+    "source": {
+      "source_id": "SRC031",
+      "titre": "Source fictive 31",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED067",
+    "nom": "Medicament 67",
+    "classe": "CLS20",
+    "traite": [
+      "MAL009",
+      "MAL015",
+      "MAL064",
+      "MAL077"
+    ],
+    "source": {
+      "source_id": "SRC069",
+      "titre": "Source fictive 69",
+      "annee": 2015
+    }
+  },
+  {
+    "medicament_id": "MED068",
+    "nom": "Medicament 68",
+    "classe": "CLS17",
+    "traite": [
+      "MAL092",
+      "MAL019"
+    ],
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED069",
+    "nom": "Medicament 69",
+    "classe": "CLS01",
+    "traite": [
+      "MAL031",
+      "MAL074",
+      "MAL054"
+    ],
+    "source": {
+      "source_id": "SRC024",
+      "titre": "Source fictive 24",
+      "annee": 2025
+    }
+  },
+  {
+    "medicament_id": "MED070",
+    "nom": "Medicament 70",
+    "classe": "CLS03",
+    "traite": [
+      "MAL009",
+      "MAL068",
+      "MAL070"
+    ],
+    "source": {
+      "source_id": "SRC065",
+      "titre": "Source fictive 65",
+      "annee": 2023
+    }
+  },
+  {
+    "medicament_id": "MED071",
+    "nom": "Medicament 71",
+    "classe": "CLS18",
+    "traite": [
+      "MAL050"
+    ],
+    "source": {
+      "source_id": "SRC061",
+      "titre": "Source fictive 61",
+      "annee": 2015
+    }
+  },
+  {
+    "medicament_id": "MED072",
+    "nom": "Medicament 72",
+    "classe": "CLS13",
+    "traite": [
+      "MAL033",
+      "MAL096",
+      "MAL003"
+    ],
+    "source": {
+      "source_id": "SRC046",
+      "titre": "Source fictive 46",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED073",
+    "nom": "Medicament 73",
+    "classe": "CLS12",
+    "traite": [
+      "MAL094",
+      "MAL085"
+    ],
+    "source": {
+      "source_id": "SRC014",
+      "titre": "Source fictive 14",
+      "annee": 2024
+    }
+  },
+  {
+    "medicament_id": "MED074",
+    "nom": "Medicament 74",
+    "classe": "CLS11",
+    "traite": [
+      "MAL006",
+      "MAL046"
+    ],
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED075",
+    "nom": "Medicament 75",
+    "classe": "CLS06",
+    "traite": [
+      "MAL090",
+      "MAL062",
+      "MAL081",
+      "MAL024"
+    ],
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED076",
+    "nom": "Medicament 76",
+    "classe": "CLS15",
+    "traite": [
+      "MAL038"
+    ],
+    "source": {
+      "source_id": "SRC026",
+      "titre": "Source fictive 26",
+      "annee": 2015
+    }
+  },
+  {
+    "medicament_id": "MED077",
+    "nom": "Medicament 77",
+    "classe": "CLS07",
+    "traite": [
+      "MAL041"
+    ],
+    "source": {
+      "source_id": "SRC040",
+      "titre": "Source fictive 40",
+      "annee": 2023
+    }
+  },
+  {
+    "medicament_id": "MED078",
+    "nom": "Medicament 78",
+    "classe": "CLS13",
+    "traite": [
+      "MAL033",
+      "MAL005",
+      "MAL097",
+      "MAL083"
+    ],
+    "source": {
+      "source_id": "SRC025",
+      "titre": "Source fictive 25",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED079",
+    "nom": "Medicament 79",
+    "classe": "CLS12",
+    "traite": [
+      "MAL084"
+    ],
+    "source": {
+      "source_id": "SRC043",
+      "titre": "Source fictive 43",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED080",
+    "nom": "Medicament 80",
+    "classe": "CLS04",
+    "traite": [
+      "MAL056",
+      "MAL052",
+      "MAL096"
+    ],
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED081",
+    "nom": "Medicament 81",
+    "classe": "CLS11",
+    "traite": [
+      "MAL064",
+      "MAL089"
+    ],
+    "source": {
+      "source_id": "SRC064",
+      "titre": "Source fictive 64",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED082",
+    "nom": "Medicament 82",
+    "classe": "CLS17",
+    "traite": [
+      "MAL011",
+      "MAL094",
+      "MAL055"
+    ],
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED083",
+    "nom": "Medicament 83",
+    "classe": "CLS20",
+    "traite": [
+      "MAL070",
+      "MAL038"
+    ],
+    "source": {
+      "source_id": "SRC042",
+      "titre": "Source fictive 42",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED084",
+    "nom": "Medicament 84",
+    "classe": "CLS03",
+    "traite": [
+      "MAL085",
+      "MAL038",
+      "MAL040"
+    ],
+    "source": {
+      "source_id": "SRC058",
+      "titre": "Source fictive 58",
+      "annee": 2024
+    }
+  },
+  {
+    "medicament_id": "MED085",
+    "nom": "Medicament 85",
+    "classe": "CLS14",
+    "traite": [
+      "MAL089",
+      "MAL057"
+    ],
+    "source": {
+      "source_id": "SRC045",
+      "titre": "Source fictive 45",
+      "annee": 2022
+    }
+  },
+  {
+    "medicament_id": "MED086",
+    "nom": "Medicament 86",
+    "classe": "CLS02",
+    "traite": [
+      "MAL079",
+      "MAL056",
+      "MAL036"
+    ],
+    "source": {
+      "source_id": "SRC008",
+      "titre": "Source fictive 8",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED087",
+    "nom": "Medicament 87",
+    "classe": "CLS13",
+    "traite": [
+      "MAL066",
+      "MAL096",
+      "MAL087"
+    ],
+    "source": {
+      "source_id": "SRC021",
+      "titre": "Source fictive 21",
+      "annee": 2015
+    }
+  },
+  {
+    "medicament_id": "MED088",
+    "nom": "Medicament 88",
+    "classe": "CLS05",
+    "traite": [
+      "MAL005",
+      "MAL017",
+      "MAL009",
+      "MAL031"
+    ],
+    "source": {
+      "source_id": "SRC047",
+      "titre": "Source fictive 47",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED089",
+    "nom": "Medicament 89",
+    "classe": "CLS13",
+    "traite": [
+      "MAL078"
+    ],
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2025
+    }
+  },
+  {
+    "medicament_id": "MED090",
+    "nom": "Medicament 90",
+    "classe": "CLS15",
+    "traite": [
+      "MAL048",
+      "MAL057",
+      "MAL098"
+    ],
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2024
+    }
+  },
+  {
+    "medicament_id": "MED091",
+    "nom": "Medicament 91",
+    "classe": "CLS05",
+    "traite": [
+      "MAL051",
+      "MAL041",
+      "MAL084"
+    ],
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED092",
+    "nom": "Medicament 92",
+    "classe": "CLS04",
+    "traite": [
+      "MAL095"
+    ],
+    "source": {
+      "source_id": "SRC024",
+      "titre": "Source fictive 24",
+      "annee": 2022
+    }
+  },
+  {
+    "medicament_id": "MED093",
+    "nom": "Medicament 93",
+    "classe": "CLS17",
+    "traite": [
+      "MAL072",
+      "MAL016",
+      "MAL034",
+      "MAL100"
+    ],
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2026
+    }
+  },
+  {
+    "medicament_id": "MED094",
+    "nom": "Medicament 94",
+    "classe": "CLS15",
+    "traite": [
+      "MAL079",
+      "MAL037"
+    ],
+    "source": {
+      "source_id": "SRC063",
+      "titre": "Source fictive 63",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED095",
+    "nom": "Medicament 95",
+    "classe": "CLS04",
+    "traite": [
+      "MAL010",
+      "MAL058"
+    ],
+    "source": {
+      "source_id": "SRC023",
+      "titre": "Source fictive 23",
+      "annee": 2026
+    }
+  },
+  {
+    "medicament_id": "MED096",
+    "nom": "Medicament 96",
+    "classe": "CLS15",
+    "traite": [
+      "MAL088"
+    ],
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2025
+    }
+  },
+  {
+    "medicament_id": "MED097",
+    "nom": "Medicament 97",
+    "classe": "CLS12",
+    "traite": [
+      "MAL071"
+    ],
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED098",
+    "nom": "Medicament 98",
+    "classe": "CLS10",
+    "traite": [
+      "MAL092",
+      "MAL091"
+    ],
+    "source": {
+      "source_id": "SRC023",
+      "titre": "Source fictive 23",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED099",
+    "nom": "Medicament 99",
+    "classe": "CLS17",
+    "traite": [
+      "MAL016",
+      "MAL026"
+    ],
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED100",
+    "nom": "Medicament 100",
+    "classe": "CLS16",
+    "traite": [
+      "MAL047"
+    ],
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2024
+    }
+  },
+  {
+    "medicament_id": "MED101",
+    "nom": "Medicament 101",
+    "classe": "CLS12",
+    "traite": [
+      "MAL071",
+      "MAL017",
+      "MAL079",
+      "MAL012"
+    ],
+    "source": {
+      "source_id": "SRC009",
+      "titre": "Source fictive 9",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED102",
+    "nom": "Medicament 102",
+    "classe": "CLS13",
+    "traite": [
+      "MAL068",
+      "MAL053",
+      "MAL099",
+      "MAL074"
+    ],
+    "source": {
+      "source_id": "SRC010",
+      "titre": "Source fictive 10",
+      "annee": 2017
+    }
+  },
+  {
+    "medicament_id": "MED103",
+    "nom": "Medicament 103",
+    "classe": "CLS11",
+    "traite": [
+      "MAL058"
+    ],
+    "source": {
+      "source_id": "SRC060",
+      "titre": "Source fictive 60",
+      "annee": 2025
+    }
+  },
+  {
+    "medicament_id": "MED104",
+    "nom": "Medicament 104",
+    "classe": "CLS17",
+    "traite": [
+      "MAL017",
+      "MAL100",
+      "MAL071"
+    ],
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2017
+    }
+  },
+  {
+    "medicament_id": "MED105",
+    "nom": "Medicament 105",
+    "classe": "CLS05",
+    "traite": [
+      "MAL065",
+      "MAL008",
+      "MAL016",
+      "MAL067"
+    ],
+    "source": {
+      "source_id": "SRC020",
+      "titre": "Source fictive 20",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED106",
+    "nom": "Medicament 106",
+    "classe": "CLS06",
+    "traite": [
+      "MAL042",
+      "MAL091"
+    ],
+    "source": {
+      "source_id": "SRC029",
+      "titre": "Source fictive 29",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED107",
+    "nom": "Medicament 107",
+    "classe": "CLS17",
+    "traite": [
+      "MAL011",
+      "MAL033",
+      "MAL026"
+    ],
+    "source": {
+      "source_id": "SRC071",
+      "titre": "Source fictive 71",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED108",
+    "nom": "Medicament 108",
+    "classe": "CLS05",
+    "traite": [
+      "MAL079",
+      "MAL069",
+      "MAL012"
+    ],
+    "source": {
+      "source_id": "SRC065",
+      "titre": "Source fictive 65",
+      "annee": 2025
+    }
+  },
+  {
+    "medicament_id": "MED109",
+    "nom": "Medicament 109",
+    "classe": "CLS06",
+    "traite": [
+      "MAL022",
+      "MAL085"
+    ],
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2026
+    }
+  },
+  {
+    "medicament_id": "MED110",
+    "nom": "Medicament 110",
+    "classe": "CLS20",
+    "traite": [
+      "MAL073",
+      "MAL006",
+      "MAL004"
+    ],
+    "source": {
+      "source_id": "SRC011",
+      "titre": "Source fictive 11",
+      "annee": 2015
+    }
+  },
+  {
+    "medicament_id": "MED111",
+    "nom": "Medicament 111",
+    "classe": "CLS19",
+    "traite": [
+      "MAL084",
+      "MAL027",
+      "MAL099"
+    ],
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED112",
+    "nom": "Medicament 112",
+    "classe": "CLS20",
+    "traite": [
+      "MAL064"
+    ],
+    "source": {
+      "source_id": "SRC070",
+      "titre": "Source fictive 70",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED113",
+    "nom": "Medicament 113",
+    "classe": "CLS10",
+    "traite": [
+      "MAL032",
+      "MAL088",
+      "MAL052",
+      "MAL039"
+    ],
+    "source": {
+      "source_id": "SRC059",
+      "titre": "Source fictive 59",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED114",
+    "nom": "Medicament 114",
+    "classe": "CLS02",
+    "traite": [
+      "MAL057",
+      "MAL054"
+    ],
+    "source": {
+      "source_id": "SRC062",
+      "titre": "Source fictive 62",
+      "annee": 2022
+    }
+  },
+  {
+    "medicament_id": "MED115",
+    "nom": "Medicament 115",
+    "classe": "CLS07",
+    "traite": [
+      "MAL078",
+      "MAL019",
+      "MAL041"
+    ],
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2026
+    }
+  },
+  {
+    "medicament_id": "MED116",
+    "nom": "Medicament 116",
+    "classe": "CLS12",
+    "traite": [
+      "MAL017",
+      "MAL098",
+      "MAL048",
+      "MAL066"
+    ],
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED117",
+    "nom": "Medicament 117",
+    "classe": "CLS11",
+    "traite": [
+      "MAL060",
+      "MAL016"
+    ],
+    "source": {
+      "source_id": "SRC035",
+      "titre": "Source fictive 35",
+      "annee": 2022
+    }
+  },
+  {
+    "medicament_id": "MED118",
+    "nom": "Medicament 118",
+    "classe": "CLS08",
+    "traite": [
+      "MAL013",
+      "MAL007"
+    ],
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED119",
+    "nom": "Medicament 119",
+    "classe": "CLS20",
+    "traite": [
+      "MAL032",
+      "MAL021",
+      "MAL042",
+      "MAL074"
+    ],
+    "source": {
+      "source_id": "SRC041",
+      "titre": "Source fictive 41",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED120",
+    "nom": "Medicament 120",
+    "classe": "CLS06",
+    "traite": [
+      "MAL066",
+      "MAL060",
+      "MAL064",
+      "MAL040"
+    ],
+    "source": {
+      "source_id": "SRC064",
+      "titre": "Source fictive 64",
+      "annee": 2015
+    }
+  },
+  {
+    "medicament_id": "MED121",
+    "nom": "Medicament 121",
+    "classe": "CLS03",
+    "traite": [
+      "MAL065",
+      "MAL059",
+      "MAL031",
+      "MAL028"
+    ],
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED122",
+    "nom": "Medicament 122",
+    "classe": "CLS02",
+    "traite": [
+      "MAL037"
+    ],
+    "source": {
+      "source_id": "SRC064",
+      "titre": "Source fictive 64",
+      "annee": 2024
+    }
+  },
+  {
+    "medicament_id": "MED123",
+    "nom": "Medicament 123",
+    "classe": "CLS16",
+    "traite": [
+      "MAL069",
+      "MAL002",
+      "MAL014"
+    ],
+    "source": {
+      "source_id": "SRC056",
+      "titre": "Source fictive 56",
+      "annee": 2017
+    }
+  },
+  {
+    "medicament_id": "MED124",
+    "nom": "Medicament 124",
+    "classe": "CLS09",
+    "traite": [
+      "MAL098",
+      "MAL052",
+      "MAL047"
+    ],
+    "source": {
+      "source_id": "SRC006",
+      "titre": "Source fictive 6",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED125",
+    "nom": "Medicament 125",
+    "classe": "CLS02",
+    "traite": [
+      "MAL047",
+      "MAL071"
+    ],
+    "source": {
+      "source_id": "SRC037",
+      "titre": "Source fictive 37",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED126",
+    "nom": "Medicament 126",
+    "classe": "CLS13",
+    "traite": [
+      "MAL098",
+      "MAL071",
+      "MAL036",
+      "MAL080"
+    ],
+    "source": {
+      "source_id": "SRC079",
+      "titre": "Source fictive 79",
+      "annee": 2016
+    }
+  },
+  {
+    "medicament_id": "MED127",
+    "nom": "Medicament 127",
+    "classe": "CLS05",
+    "traite": [
+      "MAL051"
+    ],
+    "source": {
+      "source_id": "SRC048",
+      "titre": "Source fictive 48",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED128",
+    "nom": "Medicament 128",
+    "classe": "CLS18",
+    "traite": [
+      "MAL097",
+      "MAL019",
+      "MAL026"
+    ],
+    "source": {
+      "source_id": "SRC078",
+      "titre": "Source fictive 78",
+      "annee": 2023
+    }
+  },
+  {
+    "medicament_id": "MED129",
+    "nom": "Medicament 129",
+    "classe": "CLS13",
+    "traite": [
+      "MAL006"
+    ],
+    "source": {
+      "source_id": "SRC005",
+      "titre": "Source fictive 5",
+      "annee": 2017
+    }
+  },
+  {
+    "medicament_id": "MED130",
+    "nom": "Medicament 130",
+    "classe": "CLS11",
+    "traite": [
+      "MAL067",
+      "MAL059",
+      "MAL020",
+      "MAL078"
+    ],
+    "source": {
+      "source_id": "SRC066",
+      "titre": "Source fictive 66",
+      "annee": 2017
+    }
+  },
+  {
+    "medicament_id": "MED131",
+    "nom": "Medicament 131",
+    "classe": "CLS11",
+    "traite": [
+      "MAL021",
+      "MAL051",
+      "MAL079"
+    ],
+    "source": {
+      "source_id": "SRC039",
+      "titre": "Source fictive 39",
+      "annee": 2024
+    }
+  },
+  {
+    "medicament_id": "MED132",
+    "nom": "Medicament 132",
+    "classe": "CLS11",
+    "traite": [
+      "MAL091",
+      "MAL073",
+      "MAL039",
+      "MAL061"
+    ],
+    "source": {
+      "source_id": "SRC003",
+      "titre": "Source fictive 3",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED133",
+    "nom": "Medicament 133",
+    "classe": "CLS11",
+    "traite": [
+      "MAL054"
+    ],
+    "source": {
+      "source_id": "SRC075",
+      "titre": "Source fictive 75",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED134",
+    "nom": "Medicament 134",
+    "classe": "CLS01",
+    "traite": [
+      "MAL034",
+      "MAL084",
+      "MAL100",
+      "MAL075"
+    ],
+    "source": {
+      "source_id": "SRC074",
+      "titre": "Source fictive 74",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED135",
+    "nom": "Medicament 135",
+    "classe": "CLS02",
+    "traite": [
+      "MAL022",
+      "MAL068",
+      "MAL081",
+      "MAL093"
+    ],
+    "source": {
+      "source_id": "SRC080",
+      "titre": "Source fictive 80",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED136",
+    "nom": "Medicament 136",
+    "classe": "CLS05",
+    "traite": [
+      "MAL005",
+      "MAL074"
+    ],
+    "source": {
+      "source_id": "SRC015",
+      "titre": "Source fictive 15",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED137",
+    "nom": "Medicament 137",
+    "classe": "CLS01",
+    "traite": [
+      "MAL041",
+      "MAL054",
+      "MAL020",
+      "MAL053"
+    ],
+    "source": {
+      "source_id": "SRC027",
+      "titre": "Source fictive 27",
+      "annee": 2021
+    }
+  },
+  {
+    "medicament_id": "MED138",
+    "nom": "Medicament 138",
+    "classe": "CLS17",
+    "traite": [
+      "MAL095",
+      "MAL094",
+      "MAL008",
+      "MAL091"
+    ],
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2023
+    }
+  },
+  {
+    "medicament_id": "MED139",
+    "nom": "Medicament 139",
+    "classe": "CLS07",
+    "traite": [
+      "MAL085",
+      "MAL062",
+      "MAL068"
+    ],
+    "source": {
+      "source_id": "SRC049",
+      "titre": "Source fictive 49",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED140",
+    "nom": "Medicament 140",
+    "classe": "CLS06",
+    "traite": [
+      "MAL069",
+      "MAL044",
+      "MAL070",
+      "MAL046"
+    ],
+    "source": {
+      "source_id": "SRC034",
+      "titre": "Source fictive 34",
+      "annee": 2024
+    }
+  },
+  {
+    "medicament_id": "MED141",
+    "nom": "Medicament 141",
+    "classe": "CLS16",
+    "traite": [
+      "MAL032",
+      "MAL036"
+    ],
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED142",
+    "nom": "Medicament 142",
+    "classe": "CLS08",
+    "traite": [
+      "MAL099",
+      "MAL037",
+      "MAL091"
+    ],
+    "source": {
+      "source_id": "SRC027",
+      "titre": "Source fictive 27",
+      "annee": 2026
+    }
+  },
+  {
+    "medicament_id": "MED143",
+    "nom": "Medicament 143",
+    "classe": "CLS16",
+    "traite": [
+      "MAL062",
+      "MAL045",
+      "MAL072"
+    ],
+    "source": {
+      "source_id": "SRC036",
+      "titre": "Source fictive 36",
+      "annee": 2019
+    }
+  },
+  {
+    "medicament_id": "MED144",
+    "nom": "Medicament 144",
+    "classe": "CLS04",
+    "traite": [
+      "MAL051",
+      "MAL045",
+      "MAL099",
+      "MAL019"
+    ],
+    "source": {
+      "source_id": "SRC038",
+      "titre": "Source fictive 38",
+      "annee": 2015
+    }
+  },
+  {
+    "medicament_id": "MED145",
+    "nom": "Medicament 145",
+    "classe": "CLS10",
+    "traite": [
+      "MAL045"
+    ],
+    "source": {
+      "source_id": "SRC057",
+      "titre": "Source fictive 57",
+      "annee": 2025
+    }
+  },
+  {
+    "medicament_id": "MED146",
+    "nom": "Medicament 146",
+    "classe": "CLS09",
+    "traite": [
+      "MAL028",
+      "MAL026",
+      "MAL069",
+      "MAL035"
+    ],
+    "source": {
+      "source_id": "SRC072",
+      "titre": "Source fictive 72",
+      "annee": 2026
+    }
+  },
+  {
+    "medicament_id": "MED147",
+    "nom": "Medicament 147",
+    "classe": "CLS09",
+    "traite": [
+      "MAL014",
+      "MAL079"
+    ],
+    "source": {
+      "source_id": "SRC076",
+      "titre": "Source fictive 76",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED148",
+    "nom": "Medicament 148",
+    "classe": "CLS08",
+    "traite": [
+      "MAL086"
+    ],
+    "source": {
+      "source_id": "SRC068",
+      "titre": "Source fictive 68",
+      "annee": 2018
+    }
+  },
+  {
+    "medicament_id": "MED149",
+    "nom": "Medicament 149",
+    "classe": "CLS08",
+    "traite": [
+      "MAL013"
+    ],
+    "source": {
+      "source_id": "SRC053",
+      "titre": "Source fictive 53",
+      "annee": 2020
+    }
+  },
+  {
+    "medicament_id": "MED150",
+    "nom": "Medicament 150",
+    "classe": "CLS16",
+    "traite": [
+      "MAL088"
+    ],
+    "source": {
+      "source_id": "SRC018",
+      "titre": "Source fictive 18",
+      "annee": 2015
+    }
+  }
+]
