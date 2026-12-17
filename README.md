@@ -1,378 +1,455 @@
-\# Graphe de connaissances biomédicales
+# 🧬 Graphe de connaissances biomédicales
 
+<p align="center">
+  <strong>Explorer les relations entre maladies, symptômes, médicaments et interactions grâce aux bases de données NoSQL et aux graphes de connaissances.</strong>
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Neo4j-Graph%20Database-008CC1?logo=neo4j&logoColor=white" alt="Neo4j">
+  <img src="https://img.shields.io/badge/Streamlit-Interface-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Status-Academic%20Project-blue" alt="Project Status">
+</p>
 
-Projet \*\*MongoDB + Neo4j\*\* : explorer les relations entre maladies, symptômes, médicaments et interactions connues.
+---
 
+> ⚠️ **Avertissement :** Ce projet utilise exclusivement des données fictives et synthétiques. Il ne produit aucun diagnostic médical et ne doit pas être utilisé pour prendre des décisions médicales.
 
+## 📌 Présentation du projet
 
-> \*\*Données entièrement fictives. Aucun diagnostic médical n'est produit.\*\*
+Ce projet consiste à développer un **graphe de connaissances biomédicales** permettant d'explorer les relations entre différentes entités :
 
-> L'outil montre uniquement des relations documentées, avec leur source. Il ne remplace pas un avis médical.
+- 🦠 Maladies
+- 🩺 Symptômes
+- 💊 Médicaments
+- ⚠️ Interactions médicamenteuses
+- 🧪 Classes thérapeutiques
+- 📚 Sources documentaires
 
+L'objectif est de combiner deux technologies complémentaires :
 
+- **MongoDB** : stockage des fiches documentaires, des informations détaillées et de leurs sources.
+- **Neo4j** : représentation des relations, exploration des chemins et analyse du réseau grâce aux algorithmes de graphes.
 
-\## Problématique
+Une interface interactive développée avec **Streamlit** permet de consulter et d'explorer les données.
 
+## 🎯 Problématique
 
+**Comment explorer efficacement les relations entre maladies, symptômes, médicaments et interactions connues à l'aide de bases de données NoSQL et de graphes de connaissances ?**
 
-Comment explorer les relations entre maladies, symptômes, médicaments et interactions connues ?
+Le projet repose sur une architecture hybride :
 
+- MongoDB assure la conservation des données documentaires et constitue la source de vérité.
+- Neo4j exploite les relations entre les entités pour permettre des recherches complexes et des parcours explicables.
+- Python assure la génération des données, leur importation, la synchronisation et les analyses.
+- Streamlit fournit une interface interactive pour visualiser les résultats.
 
+## 🏗️ Architecture du système
 
-\- \*\*MongoDB\*\* conserve les fiches documentaires, avec leurs sources (données riches et variables).
-
-\- \*\*Neo4j\*\* exploite les relations : liens indirects, chemins explicables, algorithmes de graphes.
-
-
-
-\## Architecture
-
-
-
+```text
+             FICHIERS JSON
+                   |
+                   ▼
+             ┌───────────┐
+             │  MongoDB  │
+             │           │
+             │ Source de │
+             │  vérité   │
+             └─────┬─────┘
+                   |
+                   ▼
+          ┌─────────────────┐
+          │  Script Python  │
+          │ Synchronisation │
+          │      MERGE      │
+          └────────┬────────┘
+                   |
+                   ▼
+             ┌───────────┐
+             │   Neo4j   │
+             │           │
+             │ Graphe de │
+             │connaissances
+             └─────┬─────┘
+                   |
+                   ▼
+          ┌─────────────────┐
+          │    Streamlit    │
+          │ Interface Web   │
+          └─────────────────┘
 ```
 
-Fichiers JSON ──► MongoDB ──► script Python (MERGE) ──► Neo4j ──► Interface Streamlit
+**Principe de synchronisation :**
 
-&#x20;               (source de vérité)                   (relations, chemins)
+MongoDB constitue la source de vérité. Neo4j représente une projection des relations extraites des documents MongoDB.
 
-```
+Le script Python utilise `MERGE` pour synchroniser les données sans créer de doublons. La base Neo4j peut ainsi être reconstruite à partir de MongoDB à tout moment.
 
+## 🗄️ Modélisation des données
 
+### 1. MongoDB — Stockage documentaire
 
-MongoDB est la \*\*source de vérité\*\*. Neo4j est une projection des relations, que l'on peut reconstruire à tout moment avec le script de synchronisation, sans créer de doublons.
-
-
-
-\## Modèles
-
-
-
-\### MongoDB : 4 collections (1 000 documents)
-
-
+Le système comporte **4 collections et 1 000 documents**.
 
 | Collection | Documents | Contenu |
+|---|---:|---|
+| `maladies` | 100 | Identifiant, nom, catégorie, symptômes associés et source |
+| `symptomes` | 150 | Identifiant, nom, zone du corps et source |
+| `medicaments` | 150 | Identifiant, nom, classe, maladies traitées et source |
+| `interactions` | 600 | Identifiant, deux médicaments, gravité, description et source |
+| **Total** | **1 000** | |
 
-|---|---|---|
+**Sécurité et intégrité des données :**
 
-| `maladies` | 100 | identifiant, nom, catégorie, liste d'identifiants de symptômes (référence), source (imbriquée) |
+- Index unique sur chaque identifiant métier.
+- Validation des documents avec `$jsonSchema`.
+- Sources documentaires intégrées aux fiches.
+- Références entre collections par identifiants métier.
 
-| `symptomes` | 150 | identifiant, nom, zone du corps, source (imbriquée) |
+### 2. Neo4j — Graphe de connaissances
 
-| `medicaments` | 150 | identifiant, nom, classe, liste d'identifiants de maladies traitées (référence), source (imbriquée) |
+Le graphe comprend **5 catégories de nœuds et 5 types de relations**.
 
-| `interactions` | 600 | identifiant, deux médicaments, gravité, description, source (imbriquée) |
-
-
-
-Chaque collection a un \*\*index unique\*\* sur son identifiant métier et un schéma de validation `$jsonSchema`.
-
-
-
-\### Neo4j : 5 catégories de nœuds, 5 types de relations
-
-
+#### Catégories de nœuds
 
 | Nœud | Nombre |
-
-|---|---|
-
+|---|---:|
 | `Maladie` | 100 |
-
 | `Symptome` | 150 |
-
 | `Medicament` | 150 |
-
 | `ClasseTherapeutique` | 20 |
-
 | `Source` | 80 |
+| **Total** | **500** |
 
-| \*\*Total\*\* | \*\*500\*\* |
+#### Types de relations
 
-
-
-| Relation | Sens | Nombre |
-
+| Relation | Sens | Description |
 |---|---|---|
+| `PROVOQUE` | Maladie → Symptôme | Association maladie-symptôme |
+| `TRAITE` | Médicament → Maladie | Association médicament-maladie |
+| `INTERAGIT_AVEC` | Médicament → Médicament | Interaction avec propriété `gravite` |
+| `APPARTIENT_A` | Médicament → Classe thérapeutique | Classification thérapeutique |
+| `DOCUMENTE_PAR` | Entité → Source | Traçabilité documentaire avec propriété `annee` |
 
-| `PROVOQUE` | Maladie → Symptome | voir `validation.py` |
+Le graphe contient **plus de 1 500 relations**.
 
-| `TRAITE` | Medicament → Maladie | voir `validation.py` |
+Chaque nœud conserve l'identifiant métier provenant de MongoDB, ce qui garantit une synchronisation cohérente grâce à `MERGE`.
 
-| `INTERAGIT\_AVEC` (propriété `gravite`) | Medicament → Medicament | 600 |
+Aucune relation de diagnostic n'est créée.
 
-| `APPARTIENT\_A` | Medicament → ClasseTherapeutique | 150 |
+## ⚙️ Technologies utilisées
 
-| `DOCUMENTE\_PAR` (propriété `annee`) | Maladie, Symptome ou Medicament → Source | 400 |
+| Technologie | Rôle |
+|---|---|
+| Python | Génération, importation, synchronisation et analyse |
+| MongoDB | Stockage documentaire |
+| Neo4j | Graphe de connaissances |
+| Cypher | Requêtes et parcours du graphe |
+| Streamlit | Interface interactive |
+| NetworkX | Analyse des graphes |
+| PageRank | Mesure de centralité |
+| Louvain | Détection de communautés |
 
+## 🚀 Installation et configuration
 
+### Prérequis
 
-Le total dépasse \*\*1 500 relations\*\*. Chaque nœud conserve l'identifiant métier de MongoDB, ce qui permet la synchronisation sans doublons grâce à `MERGE`. Il n'existe aucune relation de type diagnostic.
+- Python 3.10 ou supérieur (testé avec Python 3.13).
+- MongoDB Community Server — port `27017`.
+- Neo4j Desktop avec une instance démarrée (`Running`) — port `7687`.
+- MongoDB Compass (facultatif).
 
+### 1. Cloner le dépôt
 
-
-\## Prérequis
-
-
-
-\- Python 3.10 ou plus (testé avec Python 3.13)
-
-\- MongoDB Community Server, port 27017 (MongoDB Compass facultatif)
-
-\- Neo4j Desktop avec une instance démarrée (état \*Running\*), port 7687 (testé avec la version 2026.11)
-
-
-
-\## Installation
-
-
-
-```bat
-
+```bash
 git clone https://github.com/mohammedmne/graphe-biomedical.git
 
 cd graphe-biomedical
+```
 
+### 2. Installer les dépendances
+
+```bash
 pip install -r requirements.txt
-
 ```
 
+### 3. Configurer les identifiants Neo4j
 
+Le mot de passe Neo4j doit être fourni par une variable d'environnement et ne doit jamais être enregistré dans le dépôt.
 
-Le mot de passe Neo4j se donne par \*\*variable d'environnement\*\*, jamais dans un fichier du dépôt :
+**Windows — Invite de commandes (CMD) :**
 
-
-
-```bat
-
-set NEO4J\_PASSWORD=votre\_mot\_de\_passe
-
+```cmd
+set NEO4J_PASSWORD=votre_mot_de_passe
 ```
 
+**Windows — PowerShell :**
 
-
-\- Dans PowerShell : `$env:NEO4J\_PASSWORD="votre\_mot\_de\_passe"`
-
-\- Si le nom d'utilisateur n'est pas `neo4j` : `set NEO4J\_USER=votre\_nom`
-
-\- La variable ne vit que dans la fenêtre du terminal : à refaire si vous la fermez.
-
-
-
-\## Exécution (dans l'ordre, depuis la racine du projet)
-
-
-
-\*\*1. Générer les données fictives et les importer dans MongoDB\*\*
-
-
-
-```bat
-
-python python\\generer\_donnees.py
-
-python python\\importer\_mongodb.py
-
+```powershell
+$env:NEO4J_PASSWORD="votre_mot_de_passe"
 ```
 
+Si le nom d'utilisateur Neo4j est différent de `neo4j` :
 
-
-La génération utilise une graine fixe (`random.seed(42)`) : tout le monde obtient les mêmes données.
-
-
-
-\*\*2. Appliquer les schémas de validation\*\*
-
-
-
-Dans MongoDB Compass, pour chacune des 4 collections : onglet \*\*Validation\*\*, \*\*Add rule\*\*, mode texte, coller le schéma correspondant de `mongo\\schemas.js`, puis \*\*Apply\*\*.
-
-
-
-\*\*3. Synchroniser vers Neo4j\*\* (rejouable : les totaux restent identiques à chaque exécution)
-
-
-
-```bat
-
-python python\\synchroniser\_neo4j.py
-
+```powershell
+$env:NEO4J_USER="votre_nom"
 ```
 
+Ces variables restent disponibles uniquement dans la fenêtre du terminal courant.
 
+## ▶️ Exécution du projet
 
-\*\*4. Calculer les algorithmes de graphes\*\*
+Toutes les commandes doivent être exécutées depuis la racine du projet et dans l'ordre suivant.
 
+### Étape 1 — Générer les données fictives
 
-
-```bat
-
-python python\\algorithmes\_graphes.py
-
+```bash
+python python/generer_donnees.py
 ```
 
+La génération utilise une graine fixe :
 
-
-\*\*5. Valider l'ensemble\*\* (volumes, intégrité, cohérence MongoDB ↔ Neo4j)
-
-
-
-```bat
-
-python python\\validation.py
-
+```python
+random.seed(42)
 ```
 
+Cela garantit la reproductibilité des jeux de données.
 
+### Étape 2 — Importer les données dans MongoDB
 
-\*\*6. Lancer l'interface interactive\*\*
-
-
-
-```bat
-
-python -m streamlit run python\\app.py
-
+```bash
+python python/importer_mongodb.py
 ```
 
+### Étape 3 — Appliquer les schémas de validation
 
+Dans MongoDB Compass, pour chacune des quatre collections :
 
-L'interface s'ouvre sur http://localhost:8501. Elle propose cinq onglets : tableau de bord, fiches (MongoDB), relations (Neo4j), chemin explicable (dessiné), analyse du réseau.
+1. Ouvrir la collection.
+2. Accéder à l'onglet **Validation**.
+3. Cliquer sur **Add Rule**.
+4. Sélectionner le mode texte.
+5. Copier le schéma correspondant depuis `mongo/schemas.js`.
+6. Cliquer sur **Apply**.
 
+### Étape 4 — Synchroniser MongoDB avec Neo4j
 
-
-\## Aperçu de l'interface
-
-
-
-Onglet \*\*Relations (Neo4j)\*\* : un médicament, sa classe, ses indications et ses interactions, avec la source de la fiche.
-
-
-
-!\[Onglet Relations](docs/captures/app\_relations.png)
-
-
-
-Onglet \*\*Analyse du réseau\*\* : les 10 médicaments les plus centraux (PageRank), avec leur degré et leur communauté Louvain.
-
-
-
-!\[Onglet Analyse du réseau](docs/captures/app\_analyse.png)
-
-
-
-\## Contenu du dépôt
-
-
-
+```bash
+python python/synchroniser_neo4j.py
 ```
 
+La synchronisation est rejouable grâce à `MERGE` : les exécutions répétées ne doivent pas créer de doublons.
+
+### Étape 5 — Exécuter les algorithmes de graphes
+
+```bash
+python python/algorithmes_graphes.py
+```
+
+### Étape 6 — Valider les données
+
+```bash
+python python/validation.py
+```
+
+Cette étape vérifie notamment les volumes, l'intégrité et la cohérence entre MongoDB et Neo4j.
+
+### Étape 7 — Lancer l'application Streamlit
+
+```bash
+python -m streamlit run python/app.py
+```
+
+L'application sera accessible à l'adresse :
+
+**http://localhost:8501**
+
+## 🖥️ Aperçu de l'interface
+
+L'application propose cinq onglets interactifs.
+
+| Onglet | Fonctionnalité |
+|---|---|
+| 📊 Tableau de bord | Vue globale des données et statistiques |
+| 📁 Fiches | Consultation des documents MongoDB |
+| 🔗 Relations | Exploration des relations Neo4j |
+| 🛤️ Chemin explicable | Visualisation des chemins entre entités |
+| 📈 Analyse du réseau | Centralité et détection de communautés |
+
+### 🔗 Relations — Neo4j
+
+Visualisation des relations d'un médicament avec sa classe thérapeutique, ses indications et ses interactions, accompagnées des sources documentaires.
+
+![Onglet Relations](docs/captures/app_relations.png)
+
+### 📈 Analyse du réseau
+
+Identification des dix médicaments les plus centraux selon PageRank, avec affichage de leur degré et de leur communauté Louvain.
+
+![Onglet Analyse du réseau](docs/captures/app_analyse.png)
+
+## 🔍 Requêtes et exploration
+
+Le projet comprend plusieurs requêtes pour exploiter les deux bases de données.
+
+### MongoDB
+
+Fichier : `mongo/requetes.js`
+
+**8 requêtes**, dont 3 pipelines d'agrégation utilisant :
+
+- `$group`
+- `$unwind`
+- `$lookup`
+- `$facet`
+
+### Neo4j
+
+Fichier : `neo4j/requetes.cypher`
+
+**10 requêtes Cypher**, utilisant notamment :
+
+- Parcours de longueur variable (`*1..3`).
+- `shortestPath`.
+- `OPTIONAL MATCH`.
+- `WITH`.
+- `UNWIND`.
+- `collect`.
+
+Ces requêtes permettent d'explorer les relations directes et indirectes entre les différentes entités.
+
+## 🧠 Algorithmes de graphes
+
+L'analyse porte sur le réseau d'interactions médicamenteuses :
+
+- 150 médicaments.
+- 600 interactions.
+- Interactions pondérées selon leur gravité.
+
+### 1. PageRank — Analyse de centralité
+
+| Indicateur | Résultat |
+|---|---:|
+| Corrélation de Spearman avec le degré | **0,925** |
+| Médicaments communs dans les deux Top 10 | **5** |
+
+**Interprétation :**
+
+PageRank suit de près le degré dans ce réseau aléatoire, mais permet de départager les médicaments ayant un degré identique grâce à la structure des connexions et aux pondérations utilisées.
+
+### 2. Louvain — Détection de communautés
+
+| Indicateur | Résultat |
+|---|---:|
+| Nombre de communautés | **10** |
+| Taille des communautés | 11 à 19 médicaments |
+| Modularité | **0,347** |
+| Pureté obtenue | **0,200** |
+| Pureté de référence aléatoire | 0,189 |
+
+**Interprétation :**
+
+Les communautés détectées ne correspondent pas directement aux classes thérapeutiques. Cela est attendu puisque les interactions et les classes thérapeutiques ont été générées indépendamment.
+
+Les communautés décrivent donc la structure du réseau synthétique et non une réalité médicale.
+
+## ⚡ Optimisation des performances
+
+Les performances ont été étudiées avant et après la création des index.
+
+### MongoDB
+
+| Requête | Avant index | Après index |
+|---|---|---|
+| Interactions graves d'un médicament | COLLSCAN : 600 documents lus | OR de deux IXSCAN : 4 documents lus |
+| Maladies associées à un symptôme | COLLSCAN : 100 documents lus | IXSCAN : 1 document lu |
+
+Index utilisés :
+
+- Index composés sur `medicament_a + gravite` et `medicament_b + gravite`.
+- Index multikey sur `symptomes`.
+
+### Neo4j
+
+| Recherche | Avant index | Après index |
+|---|---:|---:|
+| Médicament par nom | NodeByLabelScan : 307 DB Hits | NodeIndexSeek : 7 DB Hits |
+| Médicament par identifiant | — | 5 DB Hits |
+
+Autres mesures :
+
+| Opération | DB Hits |
+|---|---:|
+| Parcours en profondeur 2 | 206 |
+| Parcours en profondeur 3 | 883 |
+
+**Conclusion :**
+
+Les index réduisent considérablement le travail effectué par les moteurs de recherche.
+
+Sur ces petits volumes, les temps d'exécution de quelques millisecondes sont trop sensibles au bruit de mesure. L'analyse privilégie donc les documents lus et les DB Hits plutôt que les durées.
+
+## ⚠️ Limites du projet
+
+- **Données synthétiques :** toutes les données sont fictives et générées aléatoirement. Elles ne possèdent aucune valeur médicale.
+- **Application locale :** l'application ne dispose pas d'authentification. Elle ne doit pas être déployée publiquement dans sa configuration actuelle.
+- **Communautés artificielles :** les communautés Louvain représentent uniquement la structure du réseau fictif.
+- **Sources très connectées :** les sources sont exclues des recherches de chemins afin d'éviter que deux entités quelconques soient reliées artificiellement par une source commune.
+- **Interactions symétriques :** elles sont stockées dans un seul sens, mais exploitées dans les deux sens.
+- **Performances :** les mesures ont été effectuées sur une seule machine et avec un nombre limité d'essais. Elles constituent des ordres de grandeur et non des garanties.
+
+## 📂 Structure du projet
+
+```text
 graphe-biomedical/
-
+│
 ├── README.md
-
 ├── requirements.txt
-
-├── data/        jeux de données JSON (fictifs)
-
-├── docs/        modèles, justifications, captures d'écran
-
-├── mongo/       schemas.js, requetes.js, performance.js
-
-├── neo4j/       requetes.cypher, performance.cypher
-
-└── python/      generer\_donnees.py, importer\_mongodb.py, synchroniser\_neo4j.py,
-
-&#x20;                algorithmes\_graphes.py, validation.py, app.py
-
+│
+├── data/
+│   └── Jeux de données JSON fictifs
+│
+├── docs/
+│   ├── modèles/
+│   └── captures/
+│       ├── app_relations.png
+│       └── app_analyse.png
+│
+├── mongo/
+│   ├── schemas.js
+│   ├── requetes.js
+│   └── performance.js
+│
+├── neo4j/
+│   ├── requetes.cypher
+│   └── performance.cypher
+│
+└── python/
+    ├── generer_donnees.py
+    ├── importer_mongodb.py
+    ├── synchroniser_neo4j.py
+    ├── algorithmes_graphes.py
+    ├── validation.py
+    └── app.py
 ```
 
+## 👥 Équipe du projet
 
+Projet réalisé dans le cadre d'un travail académique.
 
-\## Requêtes
+| Membre | |
+|---|---|
+| Mohammed MOUMINE | |
+| Malak ATIFI | |
+| Ikram HAJJAD | |
 
+---
 
-
-\- \*\*MongoDB\*\* (`mongo/requetes.js`) : 8 requêtes, dont 3 pipelines d'agrégation (`$group`, `$unwind`, `$lookup`, `$facet`).
-
-\- \*\*Neo4j\*\* (`neo4j/requetes.cypher`) : 10 requêtes Cypher, avec parcours de longueur variable (`\*1..3`), `shortestPath`, `OPTIONAL MATCH`, `WITH`, `UNWIND` et `collect`.
-
-
-
-\## Algorithmes de graphes
-
-
-
-Sur le réseau d'interactions entre médicaments (150 médicaments, 600 interactions, pondérées par la gravité) :
-
-
-
-| Algorithme | Comparé à | Résultat |
-
-|---|---|---|
-
-| PageRank (centralité) | degré (nombre d'interactions) | corrélation de Spearman \*\*0,925\*\* ; \*\*5\*\* médicaments en commun sur les 10 premiers |
-
-| Louvain (communautés) | classes thérapeutiques | \*\*10\*\* communautés (de 11 à 19 médicaments), modularité \*\*0,347\*\*, pureté \*\*0,2\*\* contre \*\*0,189\*\* pour des classes mélangées au hasard |
-
-
-
-Lecture : PageRank suit de près le degré dans ce réseau aléatoire, mais départage les médicaments à degré égal grâce aux gravités. Les communautés de Louvain \*\*ne correspondent pas\*\* aux classes thérapeutiques, ce qui est attendu puisque les classes et les interactions ont été générées indépendamment.
-
-
-
-\## Performances (avant / après index)
-
-
-
-| Mesure | Avant index | Après index |
-
-|---|---|---|
-
-| MongoDB, interactions graves d'un médicament (index composés `medicament\_a`+`gravite` et `medicament\_b`+`gravite`) | `COLLSCAN`, \*\*600\*\* fiches lues | `OR` de deux `IXSCAN`, \*\*4\*\* fiches lues |
-
-| MongoDB, maladies liées à un symptôme (index multikey sur `symptomes`) | `COLLSCAN`, \*\*100\*\* fiches lues | `IXSCAN`, \*\*1\*\* fiche lue |
-
-| Neo4j, recherche d'un médicament par nom (index sur `Medicament.nom`) | `NodeByLabelScan`, \*\*307\*\* DB Hits | `NodeIndexSeek`, \*\*7\*\* DB Hits |
-
-
-
-Autres mesures Neo4j : recherche par identifiant (index issu de la contrainte d'unicité) : \*\*5\*\* DB Hits ; parcours à partir d'un médicament : \*\*206\*\* DB Hits en profondeur 2, \*\*883\*\* en profondeur 3.
-
-
-
-Sur ces petits volumes, les durées mesurées (quelques millisecondes) relèvent du bruit de mesure. On compare donc le \*\*travail effectué\*\* (fiches lues, DB Hits), pas le temps.
-
-
-
-\## Limites
-
-
-
-\- Données \*\*synthétiques et aléatoires\*\* : aucun résultat n'a de valeur médicale.
-
-\- Application \*\*locale\*\*, sans authentification des utilisateurs : ne pas la mettre en ligne telle quelle.
-
-\- La modularité de Louvain (0,347) est probablement proche de celle d'un graphe aléatoire de même taille : les communautés décrivent la structure du réseau fictif, pas une réalité médicale.
-
-\- Les sources sont des nœuds très connectés : on les exclut des recherches de chemins, sinon deux entités quelconques seraient reliées par une source commune.
-
-\- Les interactions sont stockées dans un sens mais lues dans les deux, car une interaction est symétrique.
-
-\- Mesures de performance faites sur une seule machine, avec quelques essais : elles donnent un ordre de grandeur, pas une garantie.
-
-
-
-\## Équipe
-
-
-
-\- Mohammed MOUMINE
-
-\- Malak ATIFI
-
-\- Ikram HAJJAD
-
-
-
+<p align="center">
+  <strong>Graphe de connaissances biomédicales</strong>
+  <br>
+  MongoDB × Neo4j × Python × Streamlit
+  <br><br>
+  <sub>Projet académique — Données entièrement fictives — 2026</sub>
+</p>
